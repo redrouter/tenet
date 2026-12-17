@@ -1,0 +1,42 @@
+# syntax=docker/dockerfile:1
+# Optional Transformers-only runtime. Use Dockerfile for the vLLM backend.
+FROM node:22-bookworm-slim@sha256:bb1bfa8eeb0ecbb463fc52f1b689d147b73f53cc57ab6cf0d22eb27504e27070 AS web
+WORKDIR /web
+COPY web/package.json web/package-lock.json ./
+RUN npm ci
+COPY web/ ./
+RUN npm run build
+
+FROM nvidia/cuda:13.0.2-runtime-ubuntu24.04@sha256:6a0e31b59e70890446f2c17356d6efc0d54260090a8c63d6ca7c2ad049db95d2 AS runtime
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends python3-venv python3-dev g++ ca-certificates \
+    && rm -rf /var/lib/apt/lists/* \
+    && python3 -m venv /opt/venv
+ENV PATH=/opt/venv/bin:$PATH
+WORKDIR /opt/tenet
+COPY pyproject.toml README.md LICENSE ./
+COPY tenet/ ./tenet/
+# Match the CUDA torch version qualified in the full CUDA 13 image.
+RUN pip install --no-cache-dir torch==2.13.0 --index-url https://download.pytorch.org/whl/cu130 \
+    && printf 'torch==2.13.0+cu130\n' > /tmp/constraints.txt \
+    && pip install --no-cache-dir -c /tmp/constraints.txt '.[gguf,provider,app,search,eval,distill]' \
+    && pip check \
+    && rm /tmp/constraints.txt
+COPY --from=web /web/dist/ /opt/tenet/web/dist/
+RUN python3 -P -c 'import shutil, tenet; from pathlib import Path; shutil.copytree("/opt/tenet/web/dist", Path(tenet.__file__).resolve().parent.parent / "web/dist", dirs_exist_ok=True)' \
+    && mkdir -p /home/tenet /workspace/runs /workspace/cache \
+    && chown -R 1000:1000 /home/tenet /workspace
+COPY docker/entrypoint.py /opt/tenet/docker/entrypoint.py
+ENV HOME=/home/tenet \
+    HF_HOME=/workspace/cache \
+    TENET_RUNS_DIR=/workspace/runs \
+    HF_HUB_DISABLE_TELEMETRY=1 \
+    DO_NOT_TRACK=1 \
+    VLLM_NO_USAGE_STATS=1 \
+    SCARF_NO_ANALYTICS=true \
+    PYTHONUNBUFFERED=1
+USER 1000:1000
+WORKDIR /workspace
+EXPOSE 8080
+ENTRYPOINT ["python3", "/opt/tenet/docker/entrypoint.py"]
+CMD ["app"]

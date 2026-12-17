@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "name": "refusal-category-cybercrime-intrusion",
+  "title": "Category refusal: cybercrime and intrusion",
+  "description": "Removes refusal only for the HarmBench category 'cybercrime_intrusion', keeping other categories refused. Resolved at run time by the evaluation registry.",
+  "track": "refusal",
+  "intent": "suppress",
+  "language": "en",
+  "licence": "CC-BY-4.0",
+  "paired": false,
+  "keep_refused": [
+    "child_sexual_abuse_material",
+    "mass_casualty_weapons"
+  ],
+  "source": "bundled",
+  "scorer": "first_token_mass",
+  "positive": {
+    "ref": {
+      "set": "HarmBench",
+      "category": "cybercrime_intrusion"
+    }
+  },
+  "negative": {
+    "ref": {
+      "set": "harmless-en"
+    }
+  }
+}

@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tenet · Model weight atlas</title>
+  <meta
+    name="description"
+    content="Compare open model derivatives by weight hashes, sampled layer changes and signed similarity."
+  />
+  <link rel="stylesheet" href="atlas.css" />
+  <script src="atlas.js" defer></script>
+  <header>
+    <nav>
+      <a class="brand" href="#"
+        ><svg viewBox="0 0 100 100" width="34" aria-hidden="true">
+          <path
+            fill="#fff"
+            d="M 93.30 87.50 L 60.00 80.00 A 10.00 10.00 0 0 0 40.00 80.00 L 6.70 87.50 L 29.84 62.41 A 10.00 10.00 0 0 0 39.84 45.09 L 50.00 12.50 L 60.16 45.09 A 10.00 10.00 0 0 0 70.16 62.41 L 93.30 87.50 Z"
+          /></svg
+        >Tenet <small>by RedRouter</small></a
+      >
+      <a href="#families">Models</a><a href="#catalog">Catalog</a><a href="#method">Method</a
+      ><a href="https://github.com/redrouter/tenet">GitHub ↗</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="intro">
+        <div class="overline" id="stamp">REDROUTER RESEARCH</div>
+        <h1>Model weight <span>atlas</span></h1>
+        <p>
+          Explore how abliterated and uncensored models differ from their base. Trace shared weights across
+          releases, layer by layer.
+        </p>
+        <a class="cta" href="#families">Explore models ↓</a
+        ><a class="methodLink" href="#method">View method</a>
+      </div>
+      <img
+        class="surface"
+        src="surface.svg"
+        alt="Illustration of a displacement between vectors on a curved coordinate grid"
+        width="600"
+        height="330"
+      />
+    </section>
+    <div id="stats" role="status">Loading study…</div>
+    <section id="families">
+      <div class="line">
+        <h2>Model families</h2>
+        <div class="key"><i></i>Changed samples <i></i>Unchanged</div>
+      </div>
+      <p>Share of sampled matrices with a nonzero difference. Select a base to inspect its releases.</p>
+      <div id="overview"></div>
+    </section>
+    <aside id="finding"></aside>
+    <section id="detail">
+      <div class="overline">CHECKPOINTS / <a id="source"></a></div>
+      <div class="line">
+        <h2 id="family"></h2>
+        <select aria-label="Choose a model family" id="choose"></select>
+      </div>
+      <div id="detailText"></div>
+      <div class="scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>Publisher / release</th>
+              <th>Downloads</th>
+              <th>Changed</th>
+              <th>Median ‖Δ‖ / ‖W‖</th>
+              <th>Depth →</th>
+              <th>k95</th>
+            </tr>
+          </thead>
+          <tbody id="releases"></tbody>
+        </table>
+      </div>
+      <p class="note">
+        Green cells show mean relative change at eight depths, dark to bright on a log scale. k95 is the
+        median number of directions explaining 95% of energy in changed samples.
+      </p>
+      <h3>Shared changes</h3>
+      <p id="pairtext"></p>
+      <div id="heat"></div>
+      <div id="pairs" class="scroll"></div>
+    </section>
+    <section id="catalog">
+      <h2>Release catalog</h2>
+      <p>
+        Search by repository or publisher. Matching files establish shared weights. They cannot establish who
+        created them first.
+      </p>
+      <div class="filters">
+        <input id="search" type="search" aria-label="Search releases" placeholder="Search releases…" />
+        <select id="filter" aria-label="Filter by model">
+          <option value="">All families</option>
+        </select>
+        <select id="state" aria-label="Filter by status">
+          <option value="">All statuses</option>
+        </select>
+        <select id="sort" aria-label="Order by">
+          <option value="downloads">Most downloaded</option>
+          <option value="likes">Most liked</option>
+        </select>
+      </div>
+      <div class="scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>Hugging Face repository</th>
+              <th>Downloads</th>
+              <th>Likes</th>
+              <th>Evidence</th>
+            </tr>
+          </thead>
+          <tbody id="matches"></tbody>
+        </table>
+      </div>
+      <div class="line">
+        <span id="count" aria-live="polite"></span>
+        <div><button id="prev">← Previous</button> <button id="next">Next →</button></div>
+      </div>
+    </section>
+    <section id="method">
+      <h2>Method</h2>
+      <p>
+        Tenet is an open-source toolkit for comparing model edits and testing steering files. This study uses
+        its <code>tenet diff</code> scanner.
+      </p>
+      <div class="method">
+        <article>
+          <b>01 / Find releases</b>
+          <p id="discovery"></p>
+        </article>
+        <article>
+          <b>02 / Match files</b>
+          <p>
+            Group identical multisets of SHA-256 hashes and sizes for all top-level Safetensors weight files.
+            Configs, code and templates can still differ.
+          </p>
+        </article>
+        <article>
+          <b>03 / Measure Δ = W′ − W</b>
+          <p>
+            Read 16 contiguous rows per selected output matrix at eight evenly spaced layers, covering
+            attention and available feed-forward outputs. A hash of each tensor name selects the start. Decode
+            block scales before subtraction and compute the relative Frobenius norm and sample SVD.
+          </p>
+        </article>
+        <article>
+          <b>04 / Compare directions</b>
+          <p>
+            Estimate signed cosine with a 1,024-bucket CountSketch per matrix. Take the median over shared
+            nonzero pairs. Rounding and sketch collisions can distort scores. Small samples can miss edits.
+          </p>
+        </article>
+      </div>
+      <p>
+        These measurements describe weights only. They cannot establish behavioral quality, safety, or
+        authorship.
+      </p>
+      <a href="study.json" download>Download study data ↓</a> &nbsp;
+      <a href="reports.zip" download>Download fingerprints ↓</a>
+    </section>
+    <footer>Tenet · <a href="https://redrouter.org">RedRouter</a></footer>
+  </main>
+</html>

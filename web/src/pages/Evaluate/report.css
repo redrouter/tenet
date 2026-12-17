@@ -1,0 +1,6 @@
+.report-group { display: grid; gap: var(--s2); }
+.report-group + .report-group { margin-top: var(--s2); }
+.report-metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr)); gap: var(--s2); }
+.report-status ul { margin-block: var(--s1) 0; }
+.report-rate { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.evaluate-report .copy-value code { white-space: nowrap; overflow-x: auto; }

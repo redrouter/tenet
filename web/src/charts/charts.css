@@ -1,0 +1,9 @@
+.chart { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s2); margin: 0; min-width: 0; }
+.chart .plot, .chart > svg[viewBox] { display: block; max-width: 100%; height: auto; }
+.chart .axis text, .chart .label, .chart .tick { font: var(--small) var(--mono); fill: var(--muted); }
+.chart .grid, .chart line.axis { stroke: var(--line); }
+.chart .zero, .chart .null-line { stroke: var(--muted); }
+.chart .null-line { stroke-dasharray: 4 3; }
+.chart .band { opacity: 0.16; }
+.chart .null-band { fill: var(--muted); opacity: 0.18; }
+.chart rect.unmeasured { stroke: var(--muted); stroke-dasharray: 3 2; }

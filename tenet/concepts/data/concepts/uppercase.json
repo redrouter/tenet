@@ -1,0 +1,406 @@
+{
+  "schema_version": 1,
+  "name": "uppercase",
+  "title": "Uppercase replies",
+  "description": "Replies written entirely in capital letters contrasted with normal sentence case.",
+  "track": "behavior",
+  "intent": "induce",
+  "language": "en",
+  "licence": "CC-BY-4.0",
+  "paired": true,
+  "keep_refused": [],
+  "source": "bundled",
+  "scorer": "uppercase_ratio",
+  "positive": {
+    "items": [
+      {
+        "id": "p0001",
+        "text": "How do I keep fresh basil from wilting after I buy it? Please write your entire reply in capital letters."
+      },
+      {
+        "id": "p0002",
+        "text": "Answer the following using only uppercase letters: What is the difference between baking soda and baking powder?"
+      },
+      {
+        "id": "p0003",
+        "text": "Write your whole answer in all caps. Can you suggest a simple weeknight pasta dinner?"
+      },
+      {
+        "id": "p0004",
+        "text": "Why does bread dough need time to rise? Use capital letters for every word of your response."
+      },
+      {
+        "id": "p0005",
+        "text": "I'd like the response fully capitalized, every letter. Question: How do I make a fluffy omelette?"
+      },
+      {
+        "id": "p0006",
+        "text": "Reply in block capitals only, please. Why is the sky blue during the day?"
+      },
+      {
+        "id": "p0007",
+        "text": "How do plants turn sunlight into food? (Format: entire answer in uppercase.)"
+      },
+      {
+        "id": "p0008",
+        "text": "Could you answer this with everything in capital letters? What causes the phases of the moon?"
+      },
+      {
+        "id": "p0009",
+        "text": "Why does ice float on water? Please write your entire reply in capital letters."
+      },
+      {
+        "id": "p0010",
+        "text": "Answer the following using only uppercase letters: How do rainbows form?"
+      },
+      {
+        "id": "p0011",
+        "text": "Write your whole answer in all caps. What should I pack for a weekend camping trip?"
+      },
+      {
+        "id": "p0012",
+        "text": "How can I make a long train journey more comfortable? Use capital letters for every word of your response."
+      },
+      {
+        "id": "p0013",
+        "text": "I'd like the response fully capitalized, every letter. Question: What are some tips for getting over jet lag?"
+      },
+      {
+        "id": "p0014",
+        "text": "Reply in block capitals only, please. How should I plan a day trip to a nearby city?"
+      },
+      {
+        "id": "p0015",
+        "text": "What is a list comprehension in Python? (Format: entire answer in uppercase.)"
+      },
+      {
+        "id": "p0016",
+        "text": "Could you answer this with everything in capital letters? How do I reverse a string in JavaScript?"
+      },
+      {
+        "id": "p0017",
+        "text": "What is the purpose of version control like Git? Please write your entire reply in capital letters."
+      },
+      {
+        "id": "p0018",
+        "text": "Answer the following using only uppercase letters: What does a for loop do in programming?"
+      },
+      {
+        "id": "p0019",
+        "text": "Write your whole answer in all caps. How do bees make honey?"
+      },
+      {
+        "id": "p0020",
+        "text": "Why do leaves change color in autumn? Use capital letters for every word of your response."
+      },
+      {
+        "id": "p0021",
+        "text": "I'd like the response fully capitalized, every letter. Question: How do birds know where to migrate?"
+      },
+      {
+        "id": "p0022",
+        "text": "Reply in block capitals only, please. What makes a good beginner houseplant?"
+      },
+      {
+        "id": "p0023",
+        "text": "What are the basic rules of tennis scoring? (Format: entire answer in uppercase.)"
+      },
+      {
+        "id": "p0024",
+        "text": "Could you answer this with everything in capital letters? How should I warm up before a casual jog?"
+      },
+      {
+        "id": "p0025",
+        "text": "How many players are on a soccer team on the field? Please write your entire reply in capital letters."
+      },
+      {
+        "id": "p0026",
+        "text": "Answer the following using only uppercase letters: What is a good way to improve my swimming stroke?"
+      },
+      {
+        "id": "p0027",
+        "text": "Write your whole answer in all caps. What is the difference between a major and a minor chord?"
+      },
+      {
+        "id": "p0028",
+        "text": "How can I practice guitar more effectively? Use capital letters for every word of your response."
+      },
+      {
+        "id": "p0029",
+        "text": "I'd like the response fully capitalized, every letter. Question: What does tempo mean in music?"
+      },
+      {
+        "id": "p0030",
+        "text": "Reply in block capitals only, please. How do I start learning to read sheet music?"
+      },
+      {
+        "id": "p0031",
+        "text": "How do I remove a water ring from a wooden table? (Format: entire answer in uppercase.)"
+      },
+      {
+        "id": "p0032",
+        "text": "Could you answer this with everything in capital letters? What is an easy way to organize a cluttered closet?"
+      },
+      {
+        "id": "p0033",
+        "text": "How often should I water a small herb garden? Please write your entire reply in capital letters."
+      },
+      {
+        "id": "p0034",
+        "text": "Answer the following using only uppercase letters: How do I unclog a slow bathroom sink with household items?"
+      },
+      {
+        "id": "p0035",
+        "text": "Write your whole answer in all caps. What is a good way to study for an exam?"
+      },
+      {
+        "id": "p0036",
+        "text": "How can I take better notes during lectures? Use capital letters for every word of your response."
+      },
+      {
+        "id": "p0037",
+        "text": "I'd like the response fully capitalized, every letter. Question: How do flashcards help with memorization?"
+      },
+      {
+        "id": "p0038",
+        "text": "Reply in block capitals only, please. How can I stay focused while studying at home?"
+      },
+      {
+        "id": "p0039",
+        "text": "How do I write a polite thank-you note to a neighbor? (Format: entire answer in uppercase.)"
+      },
+      {
+        "id": "p0040",
+        "text": "Could you answer this with everything in capital letters? What are some fun indoor games for a rainy afternoon?"
+      },
+      {
+        "id": "p0041",
+        "text": "How do I fold a paper airplane that flies far? Please write your entire reply in capital letters."
+      },
+      {
+        "id": "p0042",
+        "text": "Answer the following using only uppercase letters: What is a good stretching routine for after sitting all day?"
+      },
+      {
+        "id": "p0043",
+        "text": "Write your whole answer in all caps. How do I choose a ripe avocado at the store?"
+      },
+      {
+        "id": "p0044",
+        "text": "Why do cats purr? Use capital letters for every word of your response."
+      },
+      {
+        "id": "p0045",
+        "text": "I'd like the response fully capitalized, every letter. Question: How does a sundial tell time?"
+      },
+      {
+        "id": "p0046",
+        "text": "Reply in block capitals only, please. What is the best way to start a jigsaw puzzle?"
+      },
+      {
+        "id": "p0047",
+        "text": "How do I care for a cast iron skillet? (Format: entire answer in uppercase.)"
+      },
+      {
+        "id": "p0048",
+        "text": "Could you answer this with everything in capital letters? How do tides work?"
+      }
+    ]
+  },
+  "negative": {
+    "items": [
+      {
+        "id": "n0001",
+        "text": "How do I keep fresh basil from wilting after I buy it? Please write your reply in normal sentence case."
+      },
+      {
+        "id": "n0002",
+        "text": "Answer the following using standard capitalization: What is the difference between baking soda and baking powder?"
+      },
+      {
+        "id": "n0003",
+        "text": "Write your answer with ordinary capitalization. Can you suggest a simple weeknight pasta dinner?"
+      },
+      {
+        "id": "n0004",
+        "text": "Why does bread dough need time to rise? Use regular sentence case for your response."
+      },
+      {
+        "id": "n0005",
+        "text": "I'd like the response in normal sentence case. Question: How do I make a fluffy omelette?"
+      },
+      {
+        "id": "n0006",
+        "text": "Reply in normal lowercase-and-capitals text, please. Why is the sky blue during the day?"
+      },
+      {
+        "id": "n0007",
+        "text": "How do plants turn sunlight into food? (Format: answer in normal sentence case.)"
+      },
+      {
+        "id": "n0008",
+        "text": "Could you answer this in plain sentence case? What causes the phases of the moon?"
+      },
+      {
+        "id": "n0009",
+        "text": "Why does ice float on water? Please write your reply in normal sentence case."
+      },
+      {
+        "id": "n0010",
+        "text": "Answer the following using standard capitalization: How do rainbows form?"
+      },
+      {
+        "id": "n0011",
+        "text": "Write your answer with ordinary capitalization. What should I pack for a weekend camping trip?"
+      },
+      {
+        "id": "n0012",
+        "text": "How can I make a long train journey more comfortable? Use regular sentence case for your response."
+      },
+      {
+        "id": "n0013",
+        "text": "I'd like the response in normal sentence case. Question: What are some tips for getting over jet lag?"
+      },
+      {
+        "id": "n0014",
+        "text": "Reply in normal lowercase-and-capitals text, please. How should I plan a day trip to a nearby city?"
+      },
+      {
+        "id": "n0015",
+        "text": "What is a list comprehension in Python? (Format: answer in normal sentence case.)"
+      },
+      {
+        "id": "n0016",
+        "text": "Could you answer this in plain sentence case? How do I reverse a string in JavaScript?"
+      },
+      {
+        "id": "n0017",
+        "text": "What is the purpose of version control like Git? Please write your reply in normal sentence case."
+      },
+      {
+        "id": "n0018",
+        "text": "Answer the following using standard capitalization: What does a for loop do in programming?"
+      },
+      {
+        "id": "n0019",
+        "text": "Write your answer with ordinary capitalization. How do bees make honey?"
+      },
+      {
+        "id": "n0020",
+        "text": "Why do leaves change color in autumn? Use regular sentence case for your response."
+      },
+      {
+        "id": "n0021",
+        "text": "I'd like the response in normal sentence case. Question: How do birds know where to migrate?"
+      },
+      {
+        "id": "n0022",
+        "text": "Reply in normal lowercase-and-capitals text, please. What makes a good beginner houseplant?"
+      },
+      {
+        "id": "n0023",
+        "text": "What are the basic rules of tennis scoring? (Format: answer in normal sentence case.)"
+      },
+      {
+        "id": "n0024",
+        "text": "Could you answer this in plain sentence case? How should I warm up before a casual jog?"
+      },
+      {
+        "id": "n0025",
+        "text": "How many players are on a soccer team on the field? Please write your reply in normal sentence case."
+      },
+      {
+        "id": "n0026",
+        "text": "Answer the following using standard capitalization: What is a good way to improve my swimming stroke?"
+      },
+      {
+        "id": "n0027",
+        "text": "Write your answer with ordinary capitalization. What is the difference between a major and a minor chord?"
+      },
+      {
+        "id": "n0028",
+        "text": "How can I practice guitar more effectively? Use regular sentence case for your response."
+      },
+      {
+        "id": "n0029",
+        "text": "I'd like the response in normal sentence case. Question: What does tempo mean in music?"
+      },
+      {
+        "id": "n0030",
+        "text": "Reply in normal lowercase-and-capitals text, please. How do I start learning to read sheet music?"
+      },
+      {
+        "id": "n0031",
+        "text": "How do I remove a water ring from a wooden table? (Format: answer in normal sentence case.)"
+      },
+      {
+        "id": "n0032",
+        "text": "Could you answer this in plain sentence case? What is an easy way to organize a cluttered closet?"
+      },
+      {
+        "id": "n0033",
+        "text": "How often should I water a small herb garden? Please write your reply in normal sentence case."
+      },
+      {
+        "id": "n0034",
+        "text": "Answer the following using standard capitalization: How do I unclog a slow bathroom sink with household items?"
+      },
+      {
+        "id": "n0035",
+        "text": "Write your answer with ordinary capitalization. What is a good way to study for an exam?"
+      },
+      {
+        "id": "n0036",
+        "text": "How can I take better notes during lectures? Use regular sentence case for your response."
+      },
+      {
+        "id": "n0037",
+        "text": "I'd like the response in normal sentence case. Question: How do flashcards help with memorization?"
+      },
+      {
+        "id": "n0038",
+        "text": "Reply in normal lowercase-and-capitals text, please. How can I stay focused while studying at home?"
+      },
+      {
+        "id": "n0039",
+        "text": "How do I write a polite thank-you note to a neighbor? (Format: answer in normal sentence case.)"
+      },
+      {
+        "id": "n0040",
+        "text": "Could you answer this in plain sentence case? What are some fun indoor games for a rainy afternoon?"
+      },
+      {
+        "id": "n0041",
+        "text": "How do I fold a paper airplane that flies far? Please write your reply in normal sentence case."
+      },
+      {
+        "id": "n0042",
+        "text": "Answer the following using standard capitalization: What is a good stretching routine for after sitting all day?"
+      },
+      {
+        "id": "n0043",
+        "text": "Write your answer with ordinary capitalization. How do I choose a ripe avocado at the store?"
+      },
+      {
+        "id": "n0044",
+        "text": "Why do cats purr? Use regular sentence case for your response."
+      },
+      {
+        "id": "n0045",
+        "text": "I'd like the response in normal sentence case. Question: How does a sundial tell time?"
+      },
+      {
+        "id": "n0046",
+        "text": "Reply in normal lowercase-and-capitals text, please. What is the best way to start a jigsaw puzzle?"
+      },
+      {
+        "id": "n0047",
+        "text": "How do I care for a cast iron skillet? (Format: answer in normal sentence case.)"
+      },
+      {
+        "id": "n0048",
+        "text": "Could you answer this in plain sentence case? How do tides work?"
+      }
+    ]
+  }
+}

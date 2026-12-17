@@ -1,0 +1,31 @@
+.distill-file-row {
+  display: grid;
+  grid-template-columns: minmax(0, max-content) auto auto;
+  justify-content: start;
+  align-items: start;
+  gap: var(--s2);
+}
+
+.distill-file-row > button {
+  margin-top: calc(1.5em + var(--s1));
+}
+
+.distill-folder {
+  display: grid;
+  gap: var(--s1);
+}
+
+@media (max-width: 48rem) {
+  .distill-file-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .distill-file-row + .distill-file-row {
+    border-top: 1px solid var(--line);
+    padding-top: var(--s2);
+  }
+
+  .distill-file-row > button {
+    margin-top: 0;
+  }
+}

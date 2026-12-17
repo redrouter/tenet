@@ -1,0 +1,41 @@
+.workbench-chat .form { max-width: none; }
+/* Prompt and its Compare button share a row; everything after spans both columns. */
+.workbench-chat > .form { grid-template-columns: minmax(0, 1fr) auto; column-gap: var(--s2); }
+.workbench-chat > .form > * { grid-column: 1 / -1; }
+.workbench-chat > .form > label:first-child { grid-column: 1; }
+.workbench-chat > .form > label:first-child + .actions { grid-column: 2; align-self: end; flex-wrap: nowrap; }
+@media (max-width: 30rem) {
+  .workbench-chat > .form > label:first-child, .workbench-chat > .form > label:first-child + .actions { grid-column: 1 / -1; }
+}
+.workbench-variants { align-items: center; }
+.workbench-variants button[aria-pressed] { display: flex; flex-wrap: wrap; gap: var(--s1); }
+.workbench-editor {
+  display: grid;
+  gap: var(--s3);
+  padding: var(--s3);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  min-width: 0;
+}
+.workbench-editor > .form-row { max-width: 30rem; }
+.workbench-file-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: var(--s2) var(--s4);
+}
+.workbench-file-row > label { flex: 1 1 12rem; max-width: 20rem; min-width: 0; }
+.workbench-strength { display: flex; align-items: start; flex-wrap: wrap; gap: var(--s2); }
+.workbench-chat .comparison { table-layout: fixed; border-collapse: separate; border-spacing: 0; }
+.workbench-chat .comparison :is(th, td) { overflow-wrap: anywhere; }
+.workbench-chat .comparison th > .info-tip { margin-inline-start: var(--s1); }
+@media (min-width: 36rem) {
+  .workbench-chat .comparison :is(th, td):first-child {
+    position: sticky;
+    left: 0;
+    z-index: 1;
+    background: var(--bg);
+    box-shadow: inset -1px 0 var(--line);
+  }
+}

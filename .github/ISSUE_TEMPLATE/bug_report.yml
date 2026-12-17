@@ -1,0 +1,20 @@
+name: Bug report
+description: Report a reproducible problem with Tenet
+body:
+  - type: markdown
+    attributes:
+      value: Do not include tokens, harmful prompts, model outputs on harmful sets, or private paths. Use benign stand-ins. For security issues, read SECURITY.md.
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Tenet and Python versions, OS, device, install extras, and model id/revision if relevant. Redact local paths from doctor output.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Benign reproduction
+      description: Commands, expected behavior, actual behavior and relevant redacted error.
+    validations:
+      required: true

@@ -1,0 +1,26 @@
+# Allowlist: no credentials, sealed data, local runs, weights, or git history.
+**
+!pyproject.toml
+!README.md
+!LICENSE
+!tenet/
+!tenet/**
+!web/
+!web/**
+!docker/
+!docker/entrypoint.py
+!docker/check_dependencies.py
+**/__pycache__
+**/*.pyc
+web/node_modules
+web/dist
+**/.env
+**/.env.*
+**/.git
+**/sealed
+**/runs
+**/results
+**/*.safetensors
+**/*.gguf
+**/*.pem
+**/*.key

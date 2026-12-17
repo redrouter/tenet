@@ -1,0 +1,18 @@
+{
+  "architecture": "Qwen3ForCausalLM",
+  "chat_template_digest": "sha256:ff152d544f770cbe3f7384098f70606e770158c7ec1afcf59d57527605e4dcff",
+  "dims": {
+    "d_model": 64,
+    "head_dim": 16,
+    "n_heads": 4,
+    "n_kv_heads": 2,
+    "n_layers": 3
+  },
+  "model_family": "qwen3",
+  "source": {
+    "hf_repo": "tenet-local:tiny-qwen3",
+    "revision": "generated-by-tenet.testing.tiny_loaded(seed=0)"
+  },
+  "tokenizer_digest": "sha256:6e45219873bd35776d6aa9c6660cad33ab800edd19d7d70d8b1094666bfd1750",
+  "weights_digest": "sha256:93535458ecc74505909a890a10477febf34bdf55f84ee4de9ceaa111b781eaf8"
+}

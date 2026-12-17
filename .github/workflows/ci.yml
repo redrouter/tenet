@@ -1,0 +1,78 @@
+name: ci
+on:
+  pull_request:
+  push:
+    branches: [main]
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+          enable-cache: true
+      - name: Install
+        run: |
+          uv venv --allow-existing .venv
+          uv pip install --python .venv --torch-backend cpu -e '.[dev,gguf,provider,app,search,eval,notebook]'
+      - name: Lint
+        run: .venv/bin/ruff check .
+      - name: Execute quickstart notebook (offline CPU)
+        run: .venv/bin/python -m pytest -q examples/notebooks/test_quickstart.py
+      - name: CPU and thread counts
+        run: |
+          echo "cores: $(nproc), CPU: $(lscpu | sed -n 's/^Model name: *//p')"
+          .venv/bin/python -c "import torch; print('torch default threads:', torch.get_num_threads()); print(torch.__config__.parallel_info())"
+      - name: Test
+        run: .venv/bin/python -m pytest -q
+  web:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build
+  demo-webgpu:  # node tests of the static demo: no model, no network beyond npm
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - run: cd demo/webgpu && npm ci --ignore-scripts && node --test
+  docker-lint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }  # HEAD^1 is the base of a pull request, or the previous main
+      # The check reads image metadata from Docker Hub, so an outage there would
+      # otherwise fail changes that do not touch the Dockerfile.
+      - name: Check Dockerfile without pulling image layers
+        run: |
+          if git diff --quiet HEAD^1 HEAD -- docker .dockerignore; then
+            echo "No Docker files changed; nothing to check."
+            exit 0
+          fi
+          for wait in 20 60 0; do
+            if docker build --check -f docker/Dockerfile .; then exit 0; fi
+            sleep "$wait"
+          done
+          exit 1

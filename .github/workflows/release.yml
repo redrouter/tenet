@@ -1,0 +1,61 @@
+name: release
+on:
+  push:
+    tags: ['v*']
+
+permissions: {}
+
+jobs:
+  build:
+    # Require maintainer-only creation and immutable v* tags.
+    if: github.repository == 'redrouter/tenet' && github.event.created
+    permissions:
+      contents: read
+    # On tags, packaging checks tenet.__version__ before building and saves the tested pair.
+    uses: ./.github/workflows/packaging.yml
+
+  release:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: distributions
+          path: dist
+      - name: Create GitHub pre-release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Resolve the exact remote ref, following annotated tags to their commit.
+          endpoint="ref/tags/$GITHUB_REF_NAME"
+          while true; do
+            target=$(gh api "repos/$GITHUB_REPOSITORY/git/$endpoint" --jq '.object | .type + " " + .sha')
+            read -r kind sha <<< "$target"
+            if [ "$kind" != tag ]; then
+              break
+            fi
+            endpoint="tags/$sha"
+          done
+          if [ "$kind" != commit ] || [ "$sha" != "$GITHUB_SHA" ]; then
+            echo "Expected $GITHUB_REF_NAME to point to commit $GITHUB_SHA, got $target" >&2
+            exit 1
+          fi
+          gh release create "$GITHUB_REF_NAME" dist/*.whl dist/*.tar.gz \
+            --repo "$GITHUB_REPOSITORY" --verify-tag --prerelease \
+            --title "Tenet $GITHUB_REF_NAME" \
+            --notes "See the [changelog]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/blob/$GITHUB_SHA/CHANGELOG.md)."
+
+  publish:
+    needs: release
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: distributions
+          path: dist
+      - uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086 # v1.14.3

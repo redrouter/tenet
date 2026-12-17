@@ -1,0 +1,83 @@
+.form.leaderboard-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s3);
+}
+
+.leaderboard-filters > label {
+  min-width: min(12rem, 100%);
+  max-width: 100%;
+}
+
+.leaderboard-scroll:focus-visible {
+  outline-offset: 0;
+}
+
+.leaderboard-table {
+  min-width: 42rem;
+  table-layout: fixed;
+}
+
+.leaderboard-table > thead th:first-child {
+  width: 36%;
+}
+
+.leaderboard-table .leaderboard-rank {
+  width: 6rem;
+  white-space: nowrap;
+}
+
+.leaderboard-table .leaderboard-number {
+  width: 16%;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.leaderboard-table .leaderboard-number .mono {
+  white-space: nowrap;
+}
+
+.leaderboard-model {
+  font-size: var(--body);
+  overflow-wrap: anywhere;
+}
+
+.leaderboard-suite,
+.leaderboard-meta,
+.leaderboard-actions {
+  font-size: var(--small);
+}
+
+.leaderboard-suite,
+.leaderboard-reference th {
+  font-weight: 400;
+}
+
+.leaderboard-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s1);
+  margin-top: var(--s1);
+  font-weight: 400;
+}
+
+.leaderboard-reference th {
+  padding-inline-start: var(--s4);
+}
+
+.leaderboard-actions > button {
+  white-space: nowrap;
+}
+
+.leaderboard-actions > a {
+  display: block;
+  margin-top: var(--s1);
+}
+
+.leaderboard-record {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--s3);
+  padding-block: var(--s2);
+  overflow-wrap: anywhere;
+}

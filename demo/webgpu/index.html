@@ -1,0 +1,64 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tenet: steering in your browser</title>
+<!-- The only external scripts: ONNX Runtime Web 1.31.1 and @huggingface/tokenizers 0.2.0,
+     pinned by version and SRI hash (pins.js; check_pins.test.mjs keeps the two in step). -->
+<script type="importmap">
+{
+  "imports": {
+    "onnxruntime-web": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.1/dist/ort.webgpu.min.mjs",
+    "@huggingface/tokenizers": "https://cdn.jsdelivr.net/npm/@huggingface/tokenizers@0.2.0/dist/tokenizers.min.mjs"
+  },
+  "integrity": {
+    "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.1/dist/ort.webgpu.min.mjs": "sha384-aMG9NGKcj83ZD2AMjPev6sLctK3QhG+MTjMhAxuHlNCjMuYUrTBEHKo9NfA+UqZq",
+    "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.1/dist/ort-wasm-simd-threaded.asyncify.mjs": "sha384-MZXSqYGZtrCJ8cYZ26C4RYRYYoYtDVV2GnAEL1cLiD+oOr3MrUSe3Hur4S7NidC1",
+    "https://cdn.jsdelivr.net/npm/@huggingface/tokenizers@0.2.0/dist/tokenizers.min.mjs": "sha384-Tl2lMbeE3RCGFLOUGQ7LhvaagysxiOw/9dulz2sD6jxNa1MckRJQBbYdVHhOoqEs"
+  }
+}
+</script>
+<style>
+  body { font: 15px/1.4 system-ui, sans-serif; max-width: 980px; margin: 2em auto; padding: 0 1em; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 1em; }
+  pre { white-space: pre-wrap; background: #f4f4f4; padding: .8em; min-height: 8em; }
+  textarea { width: 100%; }
+  .d { background: #ffe08a; }
+  .box { border: 1px solid #ccc; padding: 0 1em; margin: 1em 0; }
+  progress { width: 100%; }
+</style>
+<h1>Stock and steered, side by side</h1>
+<p>Qwen3.5-0.8B runs on your GPU through WebGPU, entirely in this tab; prompts and outputs never leave it.
+The steered column applies one steering file, <b id="fileName">…</b>, at run time to the same weights
+(<span id="fileLayers"></span>). <span id="fileDesc"></span></p>
+<p><small>Single-turn chat, thinking off. Both columns use greedy decoding (no sampling, so no seed is
+involved): the same prompt always gives the same output. Highlighted tokens are not part of the longest
+common token sequence of the two outputs.</small></p>
+<div id="unsupported" class="box" hidden>
+  <p><b>This demo needs WebGPU.</b> <span id="whyUnsupported"></span></p>
+  <p>Tested on Google Chrome 158 on macOS (Apple M4). Other browsers with WebGPU and 16-bit shader floats
+  (recent Chrome or Edge on Windows, macOS or ChromeOS, Chrome on Android) may work but are untested.</p>
+</div>
+<div id="notice" class="box">
+  <p><b>Download notice.</b> Starting the demo downloads <b id="size">…</b>: the model weights and tokenizer
+  from huggingface.co at pinned revisions, the patched model graph from this site, and the ONNX Runtime
+  WebAssembly file from cdn.jsdelivr.net. Every file is checked against a pinned hash, and the model files
+  are kept in this browser's cache storage for the next visit. Nothing downloads until you click.</p>
+  <p><button id="downloadBtn" disabled>Download the model and start</button>
+  <progress id="progress" value="0" max="1"></progress> <small id="progressText">0.0 MB</small></p>
+</div>
+<p id="status">Starting…</p>
+<pre id="error" class="box" hidden></pre>
+<div id="chat" hidden>
+<p id="examples"></p>
+<textarea id="prompt" rows="2">Give me three tips for keeping houseplants healthy.</textarea>
+<p><label>Strength α <input id="alpha" type="range" min="0" max="1" step="0.05" value="0.6">
+  <output id="alphaOut">0.6</output></label>
+  <label>Tokens <input id="maxNew" type="number" value="60" min="1" max="256"></label>
+  <button id="run" disabled>Run</button></p>
+<div class="cols">
+  <div><h2>Stock</h2><pre id="stock"></pre></div>
+  <div><h2>Steered</h2><pre id="steered"></pre></div>
+</div>
+<p id="summary"></p>
+</div>
+<script type="module" src="demo.js"></script>

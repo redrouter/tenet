@@ -1,0 +1,18 @@
+{
+  "format": "tenet-profile",
+  "version": "0.1",
+  "name": "synthetic-example",
+  "files": [
+    {
+      "path": "push.tenet.safetensors",
+      "strength": 1.0,
+      "behavior_digest": "sha256:d53d48c38f73f1fda67081ac11fe5db667da88a124feb8367dc5be268d3f3747"
+    },
+    {
+      "path": "conditional-cap.tenet.safetensors",
+      "strength": 1.0,
+      "behavior_digest": "sha256:15f4d836db3fe8cba71ecac99fef02b168dba353b0237901a69e04a07f199b89"
+    }
+  ],
+  "conflict_policy": "warn"
+}

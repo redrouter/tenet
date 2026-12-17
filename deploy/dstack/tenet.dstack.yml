@@ -1,0 +1,22 @@
+# Template only; task mode keeps the app reachable over dstack's SSH tunnel.
+type: task
+name: tenet
+image: tenet:0.1.0-cu13  # Replace with your accessible private registry image.
+resources:
+  gpu:
+    vendor: nvidia
+    count: 1
+    memory: 24GB..
+    compute_capability: "8.0.."
+ports:
+  - 8080
+commands:
+  - python3 /opt/tenet/docker/entrypoint.py app
+volumes:
+  - name: tenet-runs
+    path: /workspace/runs
+  - name: tenet-model-cache
+    path: /workspace/cache
+# Create these two network volumes in your chosen backend/region first.
+# Set TENET_TOKEN via your user's secret mechanism.
+# Inference is not started by this single-process template.

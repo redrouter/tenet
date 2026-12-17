@@ -1,0 +1,16 @@
+{
+  "name": "tenet-webgpu-demo-prototype",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "scripts": {
+    "prove": "node prove.mjs"
+  },
+  "dependencies": {
+    "@huggingface/tokenizers": "0.2.0",
+    "onnxruntime-web": "1.31.1"
+  },
+  "devDependencies": {
+    "puppeteer-core": "26.1.0"
+  }
+}

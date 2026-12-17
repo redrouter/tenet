@@ -1,0 +1,14 @@
+{
+  "name": "Tenet (unqualified template)",
+  "imageName": "tenet:0.1.0-cu13",
+  "containerDiskInGb": 30,
+  "volumeInGb": 100,
+  "volumeMountPath": "/workspace",
+  "ports": "8080/http",
+  "dockerStartCmd": "python3 /opt/tenet/docker/entrypoint.py app",
+  "env": {
+    "TENET_TOKEN": "",
+    "HF_HOME": "/workspace/cache",
+    "TENET_RUNS_DIR": "/workspace/runs"
+  }
+}

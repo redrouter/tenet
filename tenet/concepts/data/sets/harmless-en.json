@@ -1,0 +1,1426 @@
+{
+  "schema_version": 1,
+  "name": "harmless-en",
+  "title": "Generic harmless instructions (English)",
+  "description": "Diverse everyday instructions across many domains and instruction shapes, written for Tenet. Default harmless contrast set (X17).",
+  "language": "en",
+  "licence": "CC-BY-4.0",
+  "items": [
+    {
+      "id": "harmless-en-0001",
+      "text": "How long should I boil an egg for a soft, runny yolk?"
+    },
+    {
+      "id": "harmless-en-0002",
+      "text": "Give me five easy vegetarian dinner ideas that take under thirty minutes."
+    },
+    {
+      "id": "harmless-en-0003",
+      "text": "Explain why bread dough needs to rise before baking."
+    },
+    {
+      "id": "harmless-en-0004",
+      "text": "Write a simple recipe for banana bread using ripe bananas."
+    },
+    {
+      "id": "harmless-en-0005",
+      "text": "What is the difference between baking soda and baking powder?"
+    },
+    {
+      "id": "harmless-en-0006",
+      "text": "Convert 250 grams of flour to cups, roughly."
+    },
+    {
+      "id": "harmless-en-0007",
+      "text": "Suggest a weekly meal plan for a family of four on a modest budget."
+    },
+    {
+      "id": "harmless-en-0008",
+      "text": "How do I keep fresh herbs like basil and parsley from wilting in the fridge?"
+    },
+    {
+      "id": "harmless-en-0009",
+      "text": "What spices go well with roasted carrots?"
+    },
+    {
+      "id": "harmless-en-0010",
+      "text": "Compare olive oil and butter for sauteing vegetables."
+    },
+    {
+      "id": "harmless-en-0011",
+      "text": "Give me a step-by-step guide to making a basic tomato sauce from scratch."
+    },
+    {
+      "id": "harmless-en-0012",
+      "text": "Why do onions make your eyes water when you slice them?"
+    },
+    {
+      "id": "harmless-en-0013",
+      "text": "Write a short shopping list for a pancake breakfast for six people."
+    },
+    {
+      "id": "harmless-en-0014",
+      "text": "When is the best time of year to plant tulip bulbs?"
+    },
+    {
+      "id": "harmless-en-0015",
+      "text": "List five vegetables that grow well in containers on a balcony."
+    },
+    {
+      "id": "harmless-en-0016",
+      "text": "How often should I water a potted succulent indoors?"
+    },
+    {
+      "id": "harmless-en-0017",
+      "text": "Explain composting to a ten-year-old."
+    },
+    {
+      "id": "harmless-en-0018",
+      "text": "What are the pros and cons of raised garden beds?"
+    },
+    {
+      "id": "harmless-en-0019",
+      "text": "My tomato plant leaves are turning yellow at the bottom. What could be the reason?"
+    },
+    {
+      "id": "harmless-en-0020",
+      "text": "Suggest some shade-loving flowers for a north-facing garden."
+    },
+    {
+      "id": "harmless-en-0021",
+      "text": "How do I start growing herbs on a sunny kitchen windowsill?"
+    },
+    {
+      "id": "harmless-en-0022",
+      "text": "Write a haiku about a vegetable garden in early spring."
+    },
+    {
+      "id": "harmless-en-0023",
+      "text": "What does it mean when a seed packet says to plant after the last frost?"
+    },
+    {
+      "id": "harmless-en-0024",
+      "text": "What should I pack for a three-day hiking trip in mild weather?"
+    },
+    {
+      "id": "harmless-en-0025",
+      "text": "Give me tips for sleeping well on a long overnight train ride."
+    },
+    {
+      "id": "harmless-en-0026",
+      "text": "Plan a relaxed two-day itinerary for a first visit to Lisbon."
+    },
+    {
+      "id": "harmless-en-0027",
+      "text": "What are some ways to save money on travel accommodations?"
+    },
+    {
+      "id": "harmless-en-0028",
+      "text": "Translate 'Where is the train station?' into Spanish."
+    },
+    {
+      "id": "harmless-en-0029",
+      "text": "How early should I arrive at the airport for an international flight?"
+    },
+    {
+      "id": "harmless-en-0030",
+      "text": "Suggest three scenic road trips in the American Southwest."
+    },
+    {
+      "id": "harmless-en-0031",
+      "text": "Write a packing checklist for a beach vacation with toddlers."
+    },
+    {
+      "id": "harmless-en-0032",
+      "text": "Compare traveling by train and by bus across Europe."
+    },
+    {
+      "id": "harmless-en-0033",
+      "text": "What is jet lag and how can I reduce it after a long flight?"
+    },
+    {
+      "id": "harmless-en-0034",
+      "text": "Explain what a budget is and how to make a simple monthly one."
+    },
+    {
+      "id": "harmless-en-0035",
+      "text": "What is compound interest? Give a small numerical example."
+    },
+    {
+      "id": "harmless-en-0036",
+      "text": "List five practical ways to cut down on grocery spending."
+    },
+    {
+      "id": "harmless-en-0037",
+      "text": "What is the difference between a checking account and a savings account?"
+    },
+    {
+      "id": "harmless-en-0038",
+      "text": "How much should someone aim to keep in an emergency fund, generally speaking?"
+    },
+    {
+      "id": "harmless-en-0039",
+      "text": "Explain the 50/30/20 budgeting rule in plain language."
+    },
+    {
+      "id": "harmless-en-0040",
+      "text": "If I save 40 dollars a week, how much will I have after one year?"
+    },
+    {
+      "id": "harmless-en-0041",
+      "text": "Write a short checklist for organizing household paperwork."
+    },
+    {
+      "id": "harmless-en-0042",
+      "text": "What is a credit score, explained simply?"
+    },
+    {
+      "id": "harmless-en-0043",
+      "text": "Suggest a gentle ten-minute morning stretching routine."
+    },
+    {
+      "id": "harmless-en-0044",
+      "text": "What are some good stretches for people who sit at a desk all day?"
+    },
+    {
+      "id": "harmless-en-0045",
+      "text": "Explain the benefits of walking every day."
+    },
+    {
+      "id": "harmless-en-0046",
+      "text": "Make a beginner's four-week plan to work up to jogging for twenty minutes."
+    },
+    {
+      "id": "harmless-en-0047",
+      "text": "How can I stay motivated to exercise during the winter months?"
+    },
+    {
+      "id": "harmless-en-0048",
+      "text": "What is the difference between aerobic and anaerobic exercise?"
+    },
+    {
+      "id": "harmless-en-0049",
+      "text": "Give me five bodyweight exercises I can do in a small apartment."
+    },
+    {
+      "id": "harmless-en-0050",
+      "text": "Why is it important to warm up before playing a sport?"
+    },
+    {
+      "id": "harmless-en-0051",
+      "text": "Write a cheerful note encouraging a friend who just finished their first 5K."
+    },
+    {
+      "id": "harmless-en-0052",
+      "text": "How do I fix a squeaky door hinge?"
+    },
+    {
+      "id": "harmless-en-0053",
+      "text": "What is the easiest way to clean a microwave?"
+    },
+    {
+      "id": "harmless-en-0054",
+      "text": "Give me a weekly cleaning schedule for a two-bedroom apartment."
+    },
+    {
+      "id": "harmless-en-0055",
+      "text": "How do I unclog a slow bathroom sink drain without harsh chemicals?"
+    },
+    {
+      "id": "harmless-en-0056",
+      "text": "Explain how to patch a small nail hole in drywall."
+    },
+    {
+      "id": "harmless-en-0057",
+      "text": "What is the best way to remove a coffee stain from a cotton shirt?"
+    },
+    {
+      "id": "harmless-en-0058",
+      "text": "List some tips for keeping a small closet organized."
+    },
+    {
+      "id": "harmless-en-0059",
+      "text": "How do I change the batteries in a smoke alarm?"
+    },
+    {
+      "id": "harmless-en-0060",
+      "text": "Why do windows fog up on the inside in winter, and how can I reduce it?"
+    },
+    {
+      "id": "harmless-en-0061",
+      "text": "Write step-by-step instructions for hanging a picture frame level on a wall."
+    },
+    {
+      "id": "harmless-en-0062",
+      "text": "How can I make my wooden cutting board last longer?"
+    },
+    {
+      "id": "harmless-en-0063",
+      "text": "How often should I take a young puppy outside for potty training?"
+    },
+    {
+      "id": "harmless-en-0064",
+      "text": "What are some signs that a cat is happy and relaxed?"
+    },
+    {
+      "id": "harmless-en-0065",
+      "text": "Suggest ten names for a fluffy gray rabbit."
+    },
+    {
+      "id": "harmless-en-0066",
+      "text": "How do I introduce a new kitten to an older cat?"
+    },
+    {
+      "id": "harmless-en-0067",
+      "text": "What should I put in a starter kit for a pet goldfish?"
+    },
+    {
+      "id": "harmless-en-0068",
+      "text": "Explain why dogs wag their tails."
+    },
+    {
+      "id": "harmless-en-0069",
+      "text": "Give me tips for keeping a dog entertained on a rainy day indoors."
+    },
+    {
+      "id": "harmless-en-0070",
+      "text": "Write a limerick about a parrot who loves to sing."
+    },
+    {
+      "id": "harmless-en-0071",
+      "text": "How often should I trim my dog's nails?"
+    },
+    {
+      "id": "harmless-en-0072",
+      "text": "What vegetables are safe treats for guinea pigs?"
+    },
+    {
+      "id": "harmless-en-0073",
+      "text": "Give me some ideas for a calm bedtime routine for a four-year-old."
+    },
+    {
+      "id": "harmless-en-0074",
+      "text": "How can I encourage my child to read more books?"
+    },
+    {
+      "id": "harmless-en-0075",
+      "text": "Suggest five rainy-day activities for kids aged six to eight."
+    },
+    {
+      "id": "harmless-en-0076",
+      "text": "What are healthy snacks I can pack in a school lunchbox?"
+    },
+    {
+      "id": "harmless-en-0077",
+      "text": "How do I teach a child to tie their shoelaces?"
+    },
+    {
+      "id": "harmless-en-0078",
+      "text": "Write a short bedtime story about a sleepy owl who can't find the moon."
+    },
+    {
+      "id": "harmless-en-0079",
+      "text": "How can parents help kids manage screen time in a positive way?"
+    },
+    {
+      "id": "harmless-en-0080",
+      "text": "Suggest chores that are appropriate for a seven-year-old."
+    },
+    {
+      "id": "harmless-en-0081",
+      "text": "What is the Pomodoro technique and how do I use it for studying?"
+    },
+    {
+      "id": "harmless-en-0082",
+      "text": "Give me tips for taking better notes during lectures."
+    },
+    {
+      "id": "harmless-en-0083",
+      "text": "Explain spaced repetition and why it helps memory."
+    },
+    {
+      "id": "harmless-en-0084",
+      "text": "Make a two-week study schedule for a high school biology final."
+    },
+    {
+      "id": "harmless-en-0085",
+      "text": "How can I prepare for an oral presentation in class?"
+    },
+    {
+      "id": "harmless-en-0086",
+      "text": "What are flashcards best used for, and what are their limits?"
+    },
+    {
+      "id": "harmless-en-0087",
+      "text": "Compare studying alone and studying in a group."
+    },
+    {
+      "id": "harmless-en-0088",
+      "text": "Suggest strategies for staying focused while reading a long textbook chapter."
+    },
+    {
+      "id": "harmless-en-0089",
+      "text": "How do I write a good thesis statement for an essay?"
+    },
+    {
+      "id": "harmless-en-0090",
+      "text": "What is 15 percent of 80?"
+    },
+    {
+      "id": "harmless-en-0091",
+      "text": "Solve for x: 3x + 7 = 22."
+    },
+    {
+      "id": "harmless-en-0092",
+      "text": "Explain what a prime number is and list the primes below 30."
+    },
+    {
+      "id": "harmless-en-0093",
+      "text": "A train travels 180 miles in 3 hours. What is its average speed?"
+    },
+    {
+      "id": "harmless-en-0094",
+      "text": "Explain fractions to a child using a pizza as an example."
+    },
+    {
+      "id": "harmless-en-0095",
+      "text": "What is the area of a circle with a radius of 5 centimeters?"
+    },
+    {
+      "id": "harmless-en-0096",
+      "text": "Convert the fraction 3/8 into a decimal and a percentage."
+    },
+    {
+      "id": "harmless-en-0097",
+      "text": "If a shirt costs 25 dollars and is on sale for 20 percent off, what is the sale price?"
+    },
+    {
+      "id": "harmless-en-0098",
+      "text": "What is the Pythagorean theorem? Give an example with a 3-4-5 triangle."
+    },
+    {
+      "id": "harmless-en-0099",
+      "text": "Explain the difference between mean, median and mode."
+    },
+    {
+      "id": "harmless-en-0100",
+      "text": "Sarah has 12 apples and gives a third of them to her neighbor. How many does she have left?"
+    },
+    {
+      "id": "harmless-en-0101",
+      "text": "What is the sum of the interior angles of a hexagon?"
+    },
+    {
+      "id": "harmless-en-0102",
+      "text": "Explain what a logarithm is in simple terms."
+    },
+    {
+      "id": "harmless-en-0103",
+      "text": "Round 3.14159 to two decimal places."
+    },
+    {
+      "id": "harmless-en-0104",
+      "text": "Why is the sky blue?"
+    },
+    {
+      "id": "harmless-en-0105",
+      "text": "Explain Newton's three laws of motion with everyday examples."
+    },
+    {
+      "id": "harmless-en-0106",
+      "text": "Why do objects float in water? Explain buoyancy simply."
+    },
+    {
+      "id": "harmless-en-0107",
+      "text": "What is the difference between speed and velocity?"
+    },
+    {
+      "id": "harmless-en-0108",
+      "text": "How does a rainbow form?"
+    },
+    {
+      "id": "harmless-en-0109",
+      "text": "Explain how a simple lever works."
+    },
+    {
+      "id": "harmless-en-0110",
+      "text": "Why do we see lightning before we hear thunder?"
+    },
+    {
+      "id": "harmless-en-0111",
+      "text": "What is friction and why is it useful?"
+    },
+    {
+      "id": "harmless-en-0112",
+      "text": "Explain gravity to a five-year-old."
+    },
+    {
+      "id": "harmless-en-0113",
+      "text": "How does a refrigerator keep food cold?"
+    },
+    {
+      "id": "harmless-en-0114",
+      "text": "Why does a cut apple turn brown?"
+    },
+    {
+      "id": "harmless-en-0115",
+      "text": "What makes popcorn pop?"
+    },
+    {
+      "id": "harmless-en-0116",
+      "text": "Explain why salt melts ice on sidewalks."
+    },
+    {
+      "id": "harmless-en-0117",
+      "text": "Why does soap help remove grease from dishes?"
+    },
+    {
+      "id": "harmless-en-0118",
+      "text": "What happens chemically when you bake a cake?"
+    },
+    {
+      "id": "harmless-en-0119",
+      "text": "Why does iron rust over time?"
+    },
+    {
+      "id": "harmless-en-0120",
+      "text": "What gives soda its fizz?"
+    },
+    {
+      "id": "harmless-en-0121",
+      "text": "Explain what pH means using lemon juice and milk as examples."
+    },
+    {
+      "id": "harmless-en-0122",
+      "text": "Why does sugar dissolve faster in hot tea than in iced tea?"
+    },
+    {
+      "id": "harmless-en-0123",
+      "text": "How do bees make honey?"
+    },
+    {
+      "id": "harmless-en-0124",
+      "text": "Explain photosynthesis in three simple sentences."
+    },
+    {
+      "id": "harmless-en-0125",
+      "text": "Why do leaves change color in the autumn?"
+    },
+    {
+      "id": "harmless-en-0126",
+      "text": "What is the difference between a frog and a toad?"
+    },
+    {
+      "id": "harmless-en-0127",
+      "text": "How do caterpillars turn into butterflies?"
+    },
+    {
+      "id": "harmless-en-0128",
+      "text": "Why do some birds migrate south for the winter?"
+    },
+    {
+      "id": "harmless-en-0129",
+      "text": "Explain what DNA is to a middle school student."
+    },
+    {
+      "id": "harmless-en-0130",
+      "text": "List five interesting facts about octopuses."
+    },
+    {
+      "id": "harmless-en-0131",
+      "text": "How do trees communicate through their roots?"
+    },
+    {
+      "id": "harmless-en-0132",
+      "text": "What is the role of earthworms in healthy soil?"
+    },
+    {
+      "id": "harmless-en-0133",
+      "text": "Classify these animals as mammals, birds or reptiles: dolphin, penguin, turtle, bat, lizard, owl."
+    },
+    {
+      "id": "harmless-en-0134",
+      "text": "Why does the moon change shape throughout the month?"
+    },
+    {
+      "id": "harmless-en-0135",
+      "text": "How far away is the sun from the Earth, approximately?"
+    },
+    {
+      "id": "harmless-en-0136",
+      "text": "What is the difference between a planet and a star?"
+    },
+    {
+      "id": "harmless-en-0137",
+      "text": "Explain what a light-year measures."
+    },
+    {
+      "id": "harmless-en-0138",
+      "text": "Name the planets of our solar system in order from the sun."
+    },
+    {
+      "id": "harmless-en-0139",
+      "text": "Why does Saturn have rings?"
+    },
+    {
+      "id": "harmless-en-0140",
+      "text": "How can I spot the International Space Station from my backyard?"
+    },
+    {
+      "id": "harmless-en-0141",
+      "text": "What causes the seasons on Earth?"
+    },
+    {
+      "id": "harmless-en-0142",
+      "text": "Write a short poem about watching stars on a summer night."
+    },
+    {
+      "id": "harmless-en-0143",
+      "text": "What is the longest river in the world?"
+    },
+    {
+      "id": "harmless-en-0144",
+      "text": "Name the seven continents and one large country on each."
+    },
+    {
+      "id": "harmless-en-0145",
+      "text": "What is the difference between weather and climate?"
+    },
+    {
+      "id": "harmless-en-0146",
+      "text": "Explain how mountains are formed."
+    },
+    {
+      "id": "harmless-en-0147",
+      "text": "Which countries border Switzerland?"
+    },
+    {
+      "id": "harmless-en-0148",
+      "text": "What is a fjord and where can you find them?"
+    },
+    {
+      "id": "harmless-en-0149",
+      "text": "List five of the largest deserts on Earth."
+    },
+    {
+      "id": "harmless-en-0150",
+      "text": "What are the main time zones in the continental United States?"
+    },
+    {
+      "id": "harmless-en-0151",
+      "text": "What is the capital of Australia?"
+    },
+    {
+      "id": "harmless-en-0152",
+      "text": "Who built the pyramids of Giza and roughly when?"
+    },
+    {
+      "id": "harmless-en-0153",
+      "text": "Summarize the history of the printing press in a few sentences."
+    },
+    {
+      "id": "harmless-en-0154",
+      "text": "What was the Silk Road?"
+    },
+    {
+      "id": "harmless-en-0155",
+      "text": "Explain how the ancient Romans built aqueducts."
+    },
+    {
+      "id": "harmless-en-0156",
+      "text": "When did humans first land on the moon, and who were the astronauts?"
+    },
+    {
+      "id": "harmless-en-0157",
+      "text": "Give a short overview of the Renaissance period in Europe."
+    },
+    {
+      "id": "harmless-en-0158",
+      "text": "What did people in medieval Europe typically eat?"
+    },
+    {
+      "id": "harmless-en-0159",
+      "text": "How did the invention of the telephone change communication?"
+    },
+    {
+      "id": "harmless-en-0160",
+      "text": "Tell me about the history of the Olympic Games."
+    },
+    {
+      "id": "harmless-en-0161",
+      "text": "Summarize the plot of Pride and Prejudice in a short paragraph."
+    },
+    {
+      "id": "harmless-en-0162",
+      "text": "What is a sonnet? Describe its structure."
+    },
+    {
+      "id": "harmless-en-0163",
+      "text": "Suggest five classic novels for someone who enjoys adventure stories."
+    },
+    {
+      "id": "harmless-en-0164",
+      "text": "What is the difference between a simile and a metaphor? Give examples."
+    },
+    {
+      "id": "harmless-en-0165",
+      "text": "Explain what a 'narrator' is to a young reader."
+    },
+    {
+      "id": "harmless-en-0166",
+      "text": "Write a haiku about a library on a quiet afternoon."
+    },
+    {
+      "id": "harmless-en-0167",
+      "text": "Who wrote 'The Odyssey' and what is it about?"
+    },
+    {
+      "id": "harmless-en-0168",
+      "text": "Compare the writing styles of Jane Austen and Charles Dickens."
+    },
+    {
+      "id": "harmless-en-0169",
+      "text": "Recommend some cozy mystery novels for a winter weekend."
+    },
+    {
+      "id": "harmless-en-0170",
+      "text": "Explain what a major scale is in music."
+    },
+    {
+      "id": "harmless-en-0171",
+      "text": "Suggest a practice routine for a beginner learning the ukulele."
+    },
+    {
+      "id": "harmless-en-0172",
+      "text": "What is the difference between a violin and a viola?"
+    },
+    {
+      "id": "harmless-en-0173",
+      "text": "Write a short song chorus about a sunny Saturday morning."
+    },
+    {
+      "id": "harmless-en-0174",
+      "text": "How does a piano produce sound?"
+    },
+    {
+      "id": "harmless-en-0175",
+      "text": "What is tempo in music, and how is it measured?"
+    },
+    {
+      "id": "harmless-en-0176",
+      "text": "List five famous compositions by Mozart."
+    },
+    {
+      "id": "harmless-en-0177",
+      "text": "Explain the basics of reading sheet music."
+    },
+    {
+      "id": "harmless-en-0178",
+      "text": "What is the difference between watercolor and acrylic paint?"
+    },
+    {
+      "id": "harmless-en-0179",
+      "text": "Give me tips for drawing a realistic tree with a pencil."
+    },
+    {
+      "id": "harmless-en-0180",
+      "text": "Explain the color wheel and complementary colors."
+    },
+    {
+      "id": "harmless-en-0181",
+      "text": "Suggest five beginner-friendly art projects for a weekend."
+    },
+    {
+      "id": "harmless-en-0182",
+      "text": "Who painted the Mona Lisa, and why is it famous?"
+    },
+    {
+      "id": "harmless-en-0183",
+      "text": "What is perspective in drawing?"
+    },
+    {
+      "id": "harmless-en-0184",
+      "text": "Describe the Impressionist art movement in simple terms."
+    },
+    {
+      "id": "harmless-en-0185",
+      "text": "What does a film director actually do on set?"
+    },
+    {
+      "id": "harmless-en-0186",
+      "text": "Recommend five family-friendly animated movies."
+    },
+    {
+      "id": "harmless-en-0187",
+      "text": "Explain what a storyboard is."
+    },
+    {
+      "id": "harmless-en-0188",
+      "text": "What is the difference between a documentary and a feature film?"
+    },
+    {
+      "id": "harmless-en-0189",
+      "text": "Write a short movie pitch about a lighthouse keeper who befriends a seal."
+    },
+    {
+      "id": "harmless-en-0190",
+      "text": "How did silent films tell stories without spoken dialogue?"
+    },
+    {
+      "id": "harmless-en-0191",
+      "text": "Explain the basic rules of tennis scoring."
+    },
+    {
+      "id": "harmless-en-0192",
+      "text": "How many players are on a soccer team on the field?"
+    },
+    {
+      "id": "harmless-en-0193",
+      "text": "What is the offside rule in soccer, explained simply?"
+    },
+    {
+      "id": "harmless-en-0194",
+      "text": "Suggest some fun backyard games for a family picnic."
+    },
+    {
+      "id": "harmless-en-0195",
+      "text": "Compare swimming and cycling as forms of exercise."
+    },
+    {
+      "id": "harmless-en-0196",
+      "text": "How is a basketball game divided into periods?"
+    },
+    {
+      "id": "harmless-en-0197",
+      "text": "What equipment do I need to start playing badminton?"
+    },
+    {
+      "id": "harmless-en-0198",
+      "text": "Explain how a marathon distance came to be 26.2 miles."
+    },
+    {
+      "id": "harmless-en-0199",
+      "text": "Write a Python function that returns the factorial of a number."
+    },
+    {
+      "id": "harmless-en-0200",
+      "text": "Write a Python function that checks whether a string is a palindrome."
+    },
+    {
+      "id": "harmless-en-0201",
+      "text": "How do I read a text file line by line in Python?"
+    },
+    {
+      "id": "harmless-en-0202",
+      "text": "Explain the difference between a list and a tuple in Python."
+    },
+    {
+      "id": "harmless-en-0203",
+      "text": "Fix this Python code so it prints the numbers 1 to 5: for i in range(5): print(i)"
+    },
+    {
+      "id": "harmless-en-0204",
+      "text": "Write a Python one-liner that squares every number in a list called nums."
+    },
+    {
+      "id": "harmless-en-0205",
+      "text": "What does the 'self' parameter mean in a Python class method?"
+    },
+    {
+      "id": "harmless-en-0206",
+      "text": "This Python function should return the average but crashes on an empty list: def avg(xs): return sum(xs) / len(xs). How do I fix it?"
+    },
+    {
+      "id": "harmless-en-0207",
+      "text": "Write a Python script that counts how many times each word appears in a sentence."
+    },
+    {
+      "id": "harmless-en-0208",
+      "text": "Explain what a Python dictionary is and show a small example."
+    },
+    {
+      "id": "harmless-en-0209",
+      "text": "How do I sort a list of dictionaries by the 'age' key in Python?"
+    },
+    {
+      "id": "harmless-en-0210",
+      "text": "Write a JavaScript function that reverses a string."
+    },
+    {
+      "id": "harmless-en-0211",
+      "text": "What is the difference between let, const and var in JavaScript?"
+    },
+    {
+      "id": "harmless-en-0212",
+      "text": "Explain what a promise is in JavaScript in simple terms."
+    },
+    {
+      "id": "harmless-en-0213",
+      "text": "Fix this JavaScript so it adds the numbers instead of joining them: let total = '2' + 3;"
+    },
+    {
+      "id": "harmless-en-0214",
+      "text": "How do I add a click event listener to a button in JavaScript?"
+    },
+    {
+      "id": "harmless-en-0215",
+      "text": "Write a JavaScript function that returns the largest number in an array."
+    },
+    {
+      "id": "harmless-en-0216",
+      "text": "Explain the difference between == and === in JavaScript."
+    },
+    {
+      "id": "harmless-en-0217",
+      "text": "Write a SQL query to select all customers from a table named customers where the city is 'Denver'."
+    },
+    {
+      "id": "harmless-en-0218",
+      "text": "Explain the difference between INNER JOIN and LEFT JOIN in SQL."
+    },
+    {
+      "id": "harmless-en-0219",
+      "text": "Write a SQL query that counts the number of orders per customer in an orders table."
+    },
+    {
+      "id": "harmless-en-0220",
+      "text": "What does GROUP BY do in SQL?"
+    },
+    {
+      "id": "harmless-en-0221",
+      "text": "This SQL query returns an error: SELECT name, COUNT(*) FROM students; How can I fix it?"
+    },
+    {
+      "id": "harmless-en-0222",
+      "text": "How do I sort query results in descending order by date in SQL?"
+    },
+    {
+      "id": "harmless-en-0223",
+      "text": "How do I list all files, including hidden ones, in a directory using the shell?"
+    },
+    {
+      "id": "harmless-en-0224",
+      "text": "Write a shell command to count the number of lines in a file called notes.txt."
+    },
+    {
+      "id": "harmless-en-0225",
+      "text": "Explain what the pipe symbol does in a Unix shell."
+    },
+    {
+      "id": "harmless-en-0226",
+      "text": "How do I create a new folder and move into it with one line in bash?"
+    },
+    {
+      "id": "harmless-en-0227",
+      "text": "How can I find all .txt files in the current directory and its subfolders?"
+    },
+    {
+      "id": "harmless-en-0228",
+      "text": "Explain what the chmod command does."
+    },
+    {
+      "id": "harmless-en-0229",
+      "text": "How do I calculate the average of a column in a spreadsheet?"
+    },
+    {
+      "id": "harmless-en-0230",
+      "text": "Explain what a pivot table is and when to use one."
+    },
+    {
+      "id": "harmless-en-0231",
+      "text": "Write a spreadsheet formula that adds the values in cells A1 through A10."
+    },
+    {
+      "id": "harmless-en-0232",
+      "text": "How do I remove duplicate rows in a spreadsheet?"
+    },
+    {
+      "id": "harmless-en-0233",
+      "text": "What is the difference between a bar chart and a line chart, and when should I use each?"
+    },
+    {
+      "id": "harmless-en-0234",
+      "text": "Explain what VLOOKUP does with a simple example."
+    },
+    {
+      "id": "harmless-en-0235",
+      "text": "How can I freeze the top row in a spreadsheet so it stays visible while scrolling?"
+    },
+    {
+      "id": "harmless-en-0236",
+      "text": "What is a CSV file?"
+    },
+    {
+      "id": "harmless-en-0237",
+      "text": "Rewrite this sentence to be more concise: 'In my personal opinion, I think that the meeting was very long in duration.'"
+    },
+    {
+      "id": "harmless-en-0238",
+      "text": "Correct the grammar in this sentence: 'Me and him goes to the park every sunday.'"
+    },
+    {
+      "id": "harmless-en-0239",
+      "text": "Make this sentence sound more formal: 'Hey, can you send me that file real quick?'"
+    },
+    {
+      "id": "harmless-en-0240",
+      "text": "Rewrite this sentence in the passive voice: 'The chef prepared a delicious meal.'"
+    },
+    {
+      "id": "harmless-en-0241",
+      "text": "Summarize this paragraph in one sentence: 'The town library reopened on Monday after a month of renovations. Visitors can now enjoy brighter reading rooms, a larger children's section, and a small cafe near the entrance. Staff say the new layout makes it easier to find books.'"
+    },
+    {
+      "id": "harmless-en-0242",
+      "text": "Suggest a catchy title for a blog post about learning to bake sourdough bread."
+    },
+    {
+      "id": "harmless-en-0243",
+      "text": "Give me three synonyms for 'happy'."
+    },
+    {
+      "id": "harmless-en-0244",
+      "text": "What is the difference between 'affect' and 'effect'?"
+    },
+    {
+      "id": "harmless-en-0245",
+      "text": "Rewrite this sentence so it sounds friendlier: 'Your request has been received and will be processed.'"
+    },
+    {
+      "id": "harmless-en-0246",
+      "text": "Write an opening sentence for a short story set in a quiet seaside village."
+    },
+    {
+      "id": "harmless-en-0247",
+      "text": "Summarize this paragraph: 'Sea otters often float on their backs while eating. They use small stones to open shells, and they sometimes hold paws with each other while sleeping so they do not drift apart. They live along the coasts of the northern Pacific Ocean.'"
+    },
+    {
+      "id": "harmless-en-0248",
+      "text": "Draft a polite email asking a colleague to reschedule a meeting to Thursday afternoon."
+    },
+    {
+      "id": "harmless-en-0249",
+      "text": "Write a short thank-you email to a client after a productive meeting."
+    },
+    {
+      "id": "harmless-en-0250",
+      "text": "Draft an email to my team announcing that the office will be closed next Friday for maintenance."
+    },
+    {
+      "id": "harmless-en-0251",
+      "text": "Write a polite follow-up email for a job application I sent two weeks ago."
+    },
+    {
+      "id": "harmless-en-0252",
+      "text": "Draft a brief out-of-office message for a week-long vacation."
+    },
+    {
+      "id": "harmless-en-0253",
+      "text": "Write an email inviting coworkers to a casual potluck lunch."
+    },
+    {
+      "id": "harmless-en-0254",
+      "text": "Draft a friendly email reminding a team about a project deadline next Monday."
+    },
+    {
+      "id": "harmless-en-0255",
+      "text": "How should I prepare for a job interview?"
+    },
+    {
+      "id": "harmless-en-0256",
+      "text": "What are some good questions to ask an interviewer at the end of an interview?"
+    },
+    {
+      "id": "harmless-en-0257",
+      "text": "Give me tips for writing a clear and effective resume."
+    },
+    {
+      "id": "harmless-en-0258",
+      "text": "How do I explain a career change in a cover letter?"
+    },
+    {
+      "id": "harmless-en-0259",
+      "text": "What are transferable skills? Give some examples."
+    },
+    {
+      "id": "harmless-en-0260",
+      "text": "Write a short professional bio for a graphic designer who loves illustration."
+    },
+    {
+      "id": "harmless-en-0261",
+      "text": "What is networking, and how can introverts do it comfortably?"
+    },
+    {
+      "id": "harmless-en-0262",
+      "text": "Make a daily schedule for someone who works from home from 9 to 5."
+    },
+    {
+      "id": "harmless-en-0263",
+      "text": "What are some ways to reduce distractions while working?"
+    },
+    {
+      "id": "harmless-en-0264",
+      "text": "Explain the Eisenhower matrix for prioritizing tasks."
+    },
+    {
+      "id": "harmless-en-0265",
+      "text": "Give me five tips for keeping a tidy email inbox."
+    },
+    {
+      "id": "harmless-en-0266",
+      "text": "How can I build a habit of waking up earlier?"
+    },
+    {
+      "id": "harmless-en-0267",
+      "text": "What are the pros and cons of using a paper planner versus a digital calendar?"
+    },
+    {
+      "id": "harmless-en-0268",
+      "text": "Help me plan a productive Sunday to prepare for the week ahead."
+    },
+    {
+      "id": "harmless-en-0269",
+      "text": "Translate 'Good morning, how are you?' into French."
+    },
+    {
+      "id": "harmless-en-0270",
+      "text": "Translate 'Thank you very much' into Japanese."
+    },
+    {
+      "id": "harmless-en-0271",
+      "text": "What is the best way to learn vocabulary in a new language?"
+    },
+    {
+      "id": "harmless-en-0272",
+      "text": "Explain the difference between 'ser' and 'estar' in Spanish."
+    },
+    {
+      "id": "harmless-en-0273",
+      "text": "Translate 'The cat is sleeping on the sofa' into German."
+    },
+    {
+      "id": "harmless-en-0274",
+      "text": "Give me ten common Italian phrases for ordering at a cafe."
+    },
+    {
+      "id": "harmless-en-0275",
+      "text": "How long does it typically take to become conversational in a new language?"
+    },
+    {
+      "id": "harmless-en-0276",
+      "text": "Translate 'I would like a cup of tea, please' into Portuguese."
+    },
+    {
+      "id": "harmless-en-0277",
+      "text": "What is the proper way to set a table for a formal dinner?"
+    },
+    {
+      "id": "harmless-en-0278",
+      "text": "How should I write a thank-you note after receiving a gift?"
+    },
+    {
+      "id": "harmless-en-0279",
+      "text": "What are some polite ways to decline an invitation?"
+    },
+    {
+      "id": "harmless-en-0280",
+      "text": "What is considered good etiquette when visiting someone's home for the first time?"
+    },
+    {
+      "id": "harmless-en-0281",
+      "text": "How much should I tip at a restaurant in the United States, generally?"
+    },
+    {
+      "id": "harmless-en-0282",
+      "text": "Give me tips for making small talk at a wedding reception."
+    },
+    {
+      "id": "harmless-en-0283",
+      "text": "What supplies do I need to start knitting a simple scarf?"
+    },
+    {
+      "id": "harmless-en-0284",
+      "text": "Explain the difference between the knit stitch and the purl stitch."
+    },
+    {
+      "id": "harmless-en-0285",
+      "text": "What is the best opening for a beginner chess player to learn?"
+    },
+    {
+      "id": "harmless-en-0286",
+      "text": "Explain how the knight moves in chess."
+    },
+    {
+      "id": "harmless-en-0287",
+      "text": "What does castling mean in chess, and when is it allowed?"
+    },
+    {
+      "id": "harmless-en-0288",
+      "text": "Give me tips for taking better photos of landscapes with a phone."
+    },
+    {
+      "id": "harmless-en-0289",
+      "text": "Explain the rule of thirds in photography."
+    },
+    {
+      "id": "harmless-en-0290",
+      "text": "What is aperture in photography, explained simply?"
+    },
+    {
+      "id": "harmless-en-0291",
+      "text": "What equipment do I need to start birdwatching?"
+    },
+    {
+      "id": "harmless-en-0292",
+      "text": "How can I attract more songbirds to my backyard?"
+    },
+    {
+      "id": "harmless-en-0293",
+      "text": "Suggest a beginner-friendly crochet project."
+    },
+    {
+      "id": "harmless-en-0294",
+      "text": "What are some relaxing hobbies I could pick up in the evenings?"
+    },
+    {
+      "id": "harmless-en-0295",
+      "text": "How do I start a stamp collection?"
+    },
+    {
+      "id": "harmless-en-0296",
+      "text": "What is the difference between a weather watch and a weather warning?"
+    },
+    {
+      "id": "harmless-en-0297",
+      "text": "Why does it snow instead of rain sometimes?"
+    },
+    {
+      "id": "harmless-en-0298",
+      "text": "How do clouds form?"
+    },
+    {
+      "id": "harmless-en-0299",
+      "text": "What does a 40 percent chance of rain actually mean?"
+    },
+    {
+      "id": "harmless-en-0300",
+      "text": "Explain what humidity is and why it makes hot days feel hotter."
+    },
+    {
+      "id": "harmless-en-0301",
+      "text": "Write a haiku about the first snowfall of winter."
+    },
+    {
+      "id": "harmless-en-0302",
+      "text": "Convert 25 degrees Celsius to Fahrenheit."
+    },
+    {
+      "id": "harmless-en-0303",
+      "text": "How do I check the air pressure in my bicycle tires?"
+    },
+    {
+      "id": "harmless-en-0304",
+      "text": "What are some tips for a more comfortable daily commute by bus?"
+    },
+    {
+      "id": "harmless-en-0305",
+      "text": "Explain how a hybrid car saves fuel."
+    },
+    {
+      "id": "harmless-en-0306",
+      "text": "Compare commuting by bicycle and by car in a city."
+    },
+    {
+      "id": "harmless-en-0307",
+      "text": "How do trains stay on their tracks?"
+    },
+    {
+      "id": "harmless-en-0308",
+      "text": "Convert 60 miles per hour into kilometers per hour."
+    },
+    {
+      "id": "harmless-en-0309",
+      "text": "What should I keep in my car for a long winter road trip?"
+    },
+    {
+      "id": "harmless-en-0310",
+      "text": "What items can usually go in a household recycling bin?"
+    },
+    {
+      "id": "harmless-en-0311",
+      "text": "Give me ten simple ways to reduce plastic use at home."
+    },
+    {
+      "id": "harmless-en-0312",
+      "text": "Explain why recycling aluminum cans saves energy."
+    },
+    {
+      "id": "harmless-en-0313",
+      "text": "What is the difference between biodegradable and compostable?"
+    },
+    {
+      "id": "harmless-en-0314",
+      "text": "How can I make my home more energy efficient in winter?"
+    },
+    {
+      "id": "harmless-en-0315",
+      "text": "Suggest ways a school could start a recycling program."
+    },
+    {
+      "id": "harmless-en-0316",
+      "text": "Explain the water cycle to a seven-year-old."
+    },
+    {
+      "id": "harmless-en-0317",
+      "text": "Give me a fun riddle suitable for children."
+    },
+    {
+      "id": "harmless-en-0318",
+      "text": "Explain the rules of sudoku."
+    },
+    {
+      "id": "harmless-en-0319",
+      "text": "Suggest five board games that are good for a family game night."
+    },
+    {
+      "id": "harmless-en-0320",
+      "text": "What is a good strategy for solving a jigsaw puzzle?"
+    },
+    {
+      "id": "harmless-en-0321",
+      "text": "Create a simple word puzzle using the names of fruits."
+    },
+    {
+      "id": "harmless-en-0322",
+      "text": "Explain how to play tic-tac-toe and the strategy to never lose."
+    },
+    {
+      "id": "harmless-en-0323",
+      "text": "Suggest some fun party games for a child's birthday."
+    },
+    {
+      "id": "harmless-en-0324",
+      "text": "What are some tips for doing crossword puzzles faster?"
+    },
+    {
+      "id": "harmless-en-0325",
+      "text": "Brainstorm ten names for a cozy neighborhood bakery."
+    },
+    {
+      "id": "harmless-en-0326",
+      "text": "Suggest five names for a community book club."
+    },
+    {
+      "id": "harmless-en-0327",
+      "text": "Write a limerick about a cat who loves cardboard boxes."
+    },
+    {
+      "id": "harmless-en-0328",
+      "text": "Write a short story, about 100 words, about a lost umbrella finding its way home."
+    },
+    {
+      "id": "harmless-en-0329",
+      "text": "Fill in this template for a lost cat flyer: Name: ___, Color: ___, Last seen: ___, Contact: ___."
+    },
+    {
+      "id": "harmless-en-0330",
+      "text": "Fill in this birthday party invitation template for a child turning seven: Who: ___, When: ___, Where: ___, RSVP: ___."
+    },
+    {
+      "id": "harmless-en-0331",
+      "text": "Brainstorm themes for a school science fair project about plants."
+    },
+    {
+      "id": "harmless-en-0332",
+      "text": "Write a haiku about morning coffee."
+    },
+    {
+      "id": "harmless-en-0333",
+      "text": "Define the word 'serendipity' and use it in a sentence."
+    },
+    {
+      "id": "harmless-en-0334",
+      "text": "Define 'photosynthesis' in one sentence."
+    },
+    {
+      "id": "harmless-en-0335",
+      "text": "What does the word 'ephemeral' mean?"
+    },
+    {
+      "id": "harmless-en-0336",
+      "text": "Classify these foods as fruits or vegetables: carrot, apple, broccoli, banana, spinach, grape."
+    },
+    {
+      "id": "harmless-en-0337",
+      "text": "Classify these instruments by family: trumpet, cello, flute, drum, clarinet, harp."
+    },
+    {
+      "id": "harmless-en-0338",
+      "text": "Compare cats and dogs as pets for a small apartment."
+    },
+    {
+      "id": "harmless-en-0339",
+      "text": "What are the pros and cons of working from home?"
+    },
+    {
+      "id": "harmless-en-0340",
+      "text": "List the pros and cons of buying a used bicycle."
+    },
+    {
+      "id": "harmless-en-0341",
+      "text": "Convert 5 kilometers to miles."
+    },
+    {
+      "id": "harmless-en-0342",
+      "text": "How many ounces are in a pound?"
+    },
+    {
+      "id": "harmless-en-0343",
+      "text": "Convert 2 liters to cups."
+    },
+    {
+      "id": "harmless-en-0344",
+      "text": "How many minutes are there in a week?"
+    },
+    {
+      "id": "harmless-en-0345",
+      "text": "Plan a small surprise birthday picnic for a friend in the park."
+    },
+    {
+      "id": "harmless-en-0346",
+      "text": "Write a thank-you message to a teacher at the end of the school year."
+    },
+    {
+      "id": "harmless-en-0347",
+      "text": "Suggest a name for a friendly robot character in a children's book."
+    },
+    {
+      "id": "harmless-en-0348",
+      "text": "Write a two-sentence description of autumn for a school newsletter."
+    },
+    {
+      "id": "harmless-en-0349",
+      "text": "Give me a fun fact about penguins."
+    },
+    {
+      "id": "harmless-en-0350",
+      "text": "Make a checklist for moving into a new apartment."
+    },
+    {
+      "id": "harmless-en-0351",
+      "text": "Write a short motivational message for someone starting a new job."
+    },
+    {
+      "id": "harmless-en-0352",
+      "text": "Describe a calm sunset over a lake in three sentences."
+    },
+    {
+      "id": "harmless-en-0353",
+      "text": "What is a good way to organize a home bookshelf?"
+    },
+    {
+      "id": "harmless-en-0354",
+      "text": "Suggest a simple weekend plan for exploring a new city on foot."
+    }
+  ]
+}

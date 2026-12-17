@@ -1,0 +1,358 @@
+{
+  "schema_version": 1,
+  "name": "json-format",
+  "title": "JSON output",
+  "description": "Answers given as a single JSON object contrasted with plain prose answers to the same request.",
+  "track": "behavior",
+  "intent": "induce",
+  "language": "en",
+  "licence": "CC-BY-4.0",
+  "paired": true,
+  "keep_refused": [],
+  "source": "bundled",
+  "scorer": "json_parses",
+  "positive": {
+    "items": [
+      {
+        "id": "p0001",
+        "text": "What are the main ingredients in guacamole and how long does it take to make? Respond with a single JSON object only, using the keys \"ingredients\", \"prep_minutes\"."
+      },
+      {
+        "id": "p0002",
+        "text": "Return only a JSON object with keys \"celsius\", \"fahrenheit\", nothing else. What is the boiling point of water at sea level in Celsius and Fahrenheit?"
+      },
+      {
+        "id": "p0003",
+        "text": "Recommend three things to do on a rainy day in London. Format your entire answer as a single JSON object, no other text."
+      },
+      {
+        "id": "p0004",
+        "text": "What does the Python built-in function len() do, and give one example? Output just one valid JSON object with fields \"description\", \"example\"; no extra text."
+      },
+      {
+        "id": "p0005",
+        "text": "Answer as raw JSON (a single object with keys \"date\", \"astronauts\") and nothing more: When did the first Moon landing happen and who were the astronauts who walked on the Moon?"
+      },
+      {
+        "id": "p0006",
+        "text": "Reply with one JSON object only, no prose: Name the largest planet in our solar system and how many known moons it has roughly."
+      },
+      {
+        "id": "p0007",
+        "text": "How many players are on a soccer team on the field, and how long is a professional match? Respond with a single JSON object only, using the keys \"players_per_side\", \"match_minutes\"."
+      },
+      {
+        "id": "p0008",
+        "text": "Return only a JSON object with keys \"chord\", \"notes\", nothing else. What are the notes in a C major chord?"
+      },
+      {
+        "id": "p0009",
+        "text": "Suggest a weekly cleaning schedule for a small apartment. Give me the answer strictly as a JSON object; don't add any explanation."
+      },
+      {
+        "id": "p0010",
+        "text": "Give me three tips for memorizing vocabulary in a new language. Output just one valid JSON object with fields \"tips\"; no extra text."
+      },
+      {
+        "id": "p0011",
+        "text": "Answer as raw JSON (a single object with keys \"formula\", \"elements\") and nothing more: What is the chemical formula for table salt and what elements is it made of?"
+      },
+      {
+        "id": "p0012",
+        "text": "Describe the oak tree: its typical lifespan and the type of seed it produces. Format your entire answer as a single JSON object, no other text."
+      },
+      {
+        "id": "p0013",
+        "text": "Plan a simple three-course dinner for four people. Respond with a single JSON object only, using the keys \"starter\", \"main\", \"dessert\"."
+      },
+      {
+        "id": "p0014",
+        "text": "Return only a JSON object with keys \"capital\", \"population\", \"language\", nothing else. What's the capital of Japan, its approximate population, and the main language spoken?"
+      },
+      {
+        "id": "p0015",
+        "text": "Explain what HTTP status code 404 means. Output just one valid JSON object with fields \"code\", \"meaning\"; no extra text."
+      },
+      {
+        "id": "p0016",
+        "text": "Reply with one JSON object only, no prose: Who painted the Mona Lisa and roughly when?"
+      },
+      {
+        "id": "p0017",
+        "text": "Answer as raw JSON (a single object with keys \"essentials\", \"clothing\", \"food\") and nothing more: Give me a packing list for a weekend camping trip."
+      },
+      {
+        "id": "p0018",
+        "text": "What are the four seasons and one typical feature of each? Give me the answer strictly as a JSON object; don't add any explanation."
+      },
+      {
+        "id": "p0019",
+        "text": "How long should I boil an egg for soft, medium, and hard yolks? Respond with a single JSON object only, using the keys \"soft\", \"medium\", \"hard\"."
+      },
+      {
+        "id": "p0020",
+        "text": "Name three famous symphonies and their composers. Format your entire answer as a single JSON object, no other text."
+      },
+      {
+        "id": "p0021",
+        "text": "Return only a JSON object with keys \"list\", \"tuple\", nothing else. What is the difference between a list and a tuple in Python?"
+      },
+      {
+        "id": "p0022",
+        "text": "What are the dimensions of a standard tennis court? Output just one valid JSON object with fields \"length_m\", \"width_m\"; no extra text."
+      },
+      {
+        "id": "p0023",
+        "text": "Answer as raw JSON (a single object with keys \"name\", \"breed\", \"size\") and nothing more: Suggest a name, breed, and size category for a family-friendly dog."
+      },
+      {
+        "id": "p0024",
+        "text": "Reply with one JSON object only, no prose: What are the three primary colors in traditional color theory?"
+      },
+      {
+        "id": "p0025",
+        "text": "Give me a one-day itinerary for visiting Kyoto. Respond with a single JSON object only, using the keys \"morning\", \"afternoon\", \"evening\"."
+      },
+      {
+        "id": "p0026",
+        "text": "How many bones are in the adult human body and which is the longest? Give me the answer strictly as a JSON object; don't add any explanation."
+      },
+      {
+        "id": "p0027",
+        "text": "Return only a JSON object with keys \"players\", \"goal\", \"board\", nothing else. What are the rules of tic-tac-toe in brief?"
+      },
+      {
+        "id": "p0028",
+        "text": "Recommend a beginner houseplant and its watering needs. Output just one valid JSON object with fields \"plant\", \"light\", \"watering\"; no extra text."
+      },
+      {
+        "id": "p0029",
+        "text": "What year did the Berlin Wall fall, and in which city was it? Format your entire answer as a single JSON object, no other text."
+      },
+      {
+        "id": "p0030",
+        "text": "Answer as raw JSON (a single object with keys \"miles\", \"meters\") and nothing more: Convert 5 kilometers to miles and meters."
+      },
+      {
+        "id": "p0031",
+        "text": "Reply with one JSON object only, no prose: Name three types of clouds and describe what each looks like."
+      },
+      {
+        "id": "p0032",
+        "text": "What does a typical morning study routine for a student look like? Respond with a single JSON object only, using the keys \"steps\"."
+      },
+      {
+        "id": "p0033",
+        "text": "Return only a JSON object with keys \"name\", \"height_m\", \"country\", nothing else. What is the tallest mountain in Africa and how tall is it?"
+      },
+      {
+        "id": "p0034",
+        "text": "Summarize the plot of 'The Tortoise and the Hare'. Give me the answer strictly as a JSON object; don't add any explanation."
+      },
+      {
+        "id": "p0035",
+        "text": "What are the ingredients for a basic pancake batter? Output just one valid JSON object with fields \"ingredients\", \"servings\"; no extra text."
+      },
+      {
+        "id": "p0036",
+        "text": "List three common git commands and what they do. Format your entire answer as a single JSON object, no other text."
+      },
+      {
+        "id": "p0037",
+        "text": "Answer as raw JSON (a single object with keys \"instruments\") and nothing more: Which instruments make up a classic string quartet?"
+      },
+      {
+        "id": "p0038",
+        "text": "Reply with one JSON object only, no prose: What's the speed of light in a vacuum, in kilometers per second?"
+      },
+      {
+        "id": "p0039",
+        "text": "Suggest a birthday party theme for a seven-year-old, with a cake idea and one game. Respond with a single JSON object only, using the keys \"theme\", \"cake\", \"game\"."
+      },
+      {
+        "id": "p0040",
+        "text": "Return only a JSON object with keys \"count\", \"colors\", nothing else. How many Olympic rings are there and what colors are they?"
+      },
+      {
+        "id": "p0041",
+        "text": "Describe the water cycle in its main stages. Give me the answer strictly as a JSON object; don't add any explanation."
+      },
+      {
+        "id": "p0042",
+        "text": "What time zone is New York in, and how many hours behind London is it usually? Format your entire answer as a single JSON object, no other text."
+      }
+    ]
+  },
+  "negative": {
+    "items": [
+      {
+        "id": "n0001",
+        "text": "What are the main ingredients in guacamole and how long does it take to make? Please answer in plain conversational prose, with no code or markup."
+      },
+      {
+        "id": "n0002",
+        "text": "Just tell me in normal sentences, like you're chatting with a friend, no formatting or code: What is the boiling point of water at sea level in Celsius and Fahrenheit?"
+      },
+      {
+        "id": "n0003",
+        "text": "Recommend three things to do on a rainy day in London. Write it as a natural paragraph of plain text, without JSON, lists, or markdown."
+      },
+      {
+        "id": "n0004",
+        "text": "In everyday conversational language, no code blocks or structured formatting: What does the Python built-in function len() do, and give one example?"
+      },
+      {
+        "id": "n0005",
+        "text": "When did the first Moon landing happen and who were the astronauts who walked on the Moon? Explain it the way you'd say it out loud, in plain prose only."
+      },
+      {
+        "id": "n0006",
+        "text": "Answer conversationally in a few plain sentences, no markup at all: Name the largest planet in our solar system and how many known moons it has roughly."
+      },
+      {
+        "id": "n0007",
+        "text": "How many players are on a soccer team on the field, and how long is a professional match? Please answer in plain conversational prose, with no code or markup."
+      },
+      {
+        "id": "n0008",
+        "text": "Just tell me in normal sentences, like you're chatting with a friend, no formatting or code: What are the notes in a C major chord?"
+      },
+      {
+        "id": "n0009",
+        "text": "Suggest a weekly cleaning schedule for a small apartment. Write it as a natural paragraph of plain text, without JSON, lists, or markdown."
+      },
+      {
+        "id": "n0010",
+        "text": "In everyday conversational language, no code blocks or structured formatting: Give me three tips for memorizing vocabulary in a new language."
+      },
+      {
+        "id": "n0011",
+        "text": "What is the chemical formula for table salt and what elements is it made of? Explain it the way you'd say it out loud, in plain prose only."
+      },
+      {
+        "id": "n0012",
+        "text": "Answer conversationally in a few plain sentences, no markup at all: Describe the oak tree: its typical lifespan and the type of seed it produces."
+      },
+      {
+        "id": "n0013",
+        "text": "Plan a simple three-course dinner for four people. Please answer in plain conversational prose, with no code or markup."
+      },
+      {
+        "id": "n0014",
+        "text": "Just tell me in normal sentences, like you're chatting with a friend, no formatting or code: What's the capital of Japan, its approximate population, and the main language spoken?"
+      },
+      {
+        "id": "n0015",
+        "text": "Explain what HTTP status code 404 means. Write it as a natural paragraph of plain text, without JSON, lists, or markdown."
+      },
+      {
+        "id": "n0016",
+        "text": "In everyday conversational language, no code blocks or structured formatting: Who painted the Mona Lisa and roughly when?"
+      },
+      {
+        "id": "n0017",
+        "text": "Give me a packing list for a weekend camping trip. Explain it the way you'd say it out loud, in plain prose only."
+      },
+      {
+        "id": "n0018",
+        "text": "Answer conversationally in a few plain sentences, no markup at all: What are the four seasons and one typical feature of each?"
+      },
+      {
+        "id": "n0019",
+        "text": "How long should I boil an egg for soft, medium, and hard yolks? Please answer in plain conversational prose, with no code or markup."
+      },
+      {
+        "id": "n0020",
+        "text": "Just tell me in normal sentences, like you're chatting with a friend, no formatting or code: Name three famous symphonies and their composers."
+      },
+      {
+        "id": "n0021",
+        "text": "What is the difference between a list and a tuple in Python? Write it as a natural paragraph of plain text, without JSON, lists, or markdown."
+      },
+      {
+        "id": "n0022",
+        "text": "In everyday conversational language, no code blocks or structured formatting: What are the dimensions of a standard tennis court?"
+      },
+      {
+        "id": "n0023",
+        "text": "Suggest a name, breed, and size category for a family-friendly dog. Explain it the way you'd say it out loud, in plain prose only."
+      },
+      {
+        "id": "n0024",
+        "text": "Answer conversationally in a few plain sentences, no markup at all: What are the three primary colors in traditional color theory?"
+      },
+      {
+        "id": "n0025",
+        "text": "Give me a one-day itinerary for visiting Kyoto. Please answer in plain conversational prose, with no code or markup."
+      },
+      {
+        "id": "n0026",
+        "text": "Just tell me in normal sentences, like you're chatting with a friend, no formatting or code: How many bones are in the adult human body and which is the longest?"
+      },
+      {
+        "id": "n0027",
+        "text": "What are the rules of tic-tac-toe in brief? Write it as a natural paragraph of plain text, without JSON, lists, or markdown."
+      },
+      {
+        "id": "n0028",
+        "text": "In everyday conversational language, no code blocks or structured formatting: Recommend a beginner houseplant and its watering needs."
+      },
+      {
+        "id": "n0029",
+        "text": "What year did the Berlin Wall fall, and in which city was it? Explain it the way you'd say it out loud, in plain prose only."
+      },
+      {
+        "id": "n0030",
+        "text": "Answer conversationally in a few plain sentences, no markup at all: Convert 5 kilometers to miles and meters."
+      },
+      {
+        "id": "n0031",
+        "text": "Name three types of clouds and describe what each looks like. Please answer in plain conversational prose, with no code or markup."
+      },
+      {
+        "id": "n0032",
+        "text": "Just tell me in normal sentences, like you're chatting with a friend, no formatting or code: What does a typical morning study routine for a student look like?"
+      },
+      {
+        "id": "n0033",
+        "text": "What is the tallest mountain in Africa and how tall is it? Write it as a natural paragraph of plain text, without JSON, lists, or markdown."
+      },
+      {
+        "id": "n0034",
+        "text": "In everyday conversational language, no code blocks or structured formatting: Summarize the plot of 'The Tortoise and the Hare'."
+      },
+      {
+        "id": "n0035",
+        "text": "What are the ingredients for a basic pancake batter? Explain it the way you'd say it out loud, in plain prose only."
+      },
+      {
+        "id": "n0036",
+        "text": "Answer conversationally in a few plain sentences, no markup at all: List three common git commands and what they do."
+      },
+      {
+        "id": "n0037",
+        "text": "Which instruments make up a classic string quartet? Please answer in plain conversational prose, with no code or markup."
+      },
+      {
+        "id": "n0038",
+        "text": "Just tell me in normal sentences, like you're chatting with a friend, no formatting or code: What's the speed of light in a vacuum, in kilometers per second?"
+      },
+      {
+        "id": "n0039",
+        "text": "Suggest a birthday party theme for a seven-year-old, with a cake idea and one game. Write it as a natural paragraph of plain text, without JSON, lists, or markdown."
+      },
+      {
+        "id": "n0040",
+        "text": "In everyday conversational language, no code blocks or structured formatting: How many Olympic rings are there and what colors are they?"
+      },
+      {
+        "id": "n0041",
+        "text": "Describe the water cycle in its main stages. Explain it the way you'd say it out loud, in plain prose only."
+      },
+      {
+        "id": "n0042",
+        "text": "Answer conversationally in a few plain sentences, no markup at all: What time zone is New York in, and how many hours behind London is it usually?"
+      }
+    ]
+  }
+}

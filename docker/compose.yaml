@@ -1,0 +1,47 @@
+# UI and REST API share the app process and origin. Inference stays internal.
+name: tenet
+x-runtime: &runtime
+  image: ${TENET_IMAGE:-tenet:0.1.0-cu${CUDA_FLAVOR:-13}}
+  build:
+    context: ..
+    dockerfile: docker/Dockerfile
+    args:
+      CUDA_FLAVOR: ${CUDA_FLAVOR:-13}
+  init: true
+  restart: on-failure:3
+  volumes:
+    - runs:/workspace/runs
+    - model-cache:/workspace/cache
+  environment: &environment
+    HF_TOKEN: ${HF_TOKEN:-}
+    HF_HUB_OFFLINE: ${HF_HUB_OFFLINE:-0}
+    TRANSFORMERS_OFFLINE: ${HF_HUB_OFFLINE:-0}
+    TENET_APP_INFERENCE: ${TENET_APP_INFERENCE:-0}
+    TENET_MODEL: ${TENET_MODEL:-Qwen/Qwen3.5-4B}
+    TENET_MODEL_REVISION: ${TENET_MODEL_REVISION:?Set a verified model commit SHA}
+  deploy:
+    resources:
+      reservations:
+        devices:
+          - driver: nvidia
+            count: 1
+            capabilities: [gpu]
+services:
+  app:
+    <<: *runtime
+    command: [app]
+    environment:
+      <<: *environment
+      TENET_TOKEN: ${TENET_TOKEN:?Set an app bearer token}
+      TENET_BIND: ${TENET_BIND:-127.0.0.1}
+    ports:
+      - "${TENET_BIND:-127.0.0.1}:${TENET_PORT:-8080}:8080"
+  inference:
+    <<: *runtime
+    command: [serve]
+    profiles: [inference]
+    # No host port: local clients may use `compose exec` or an SSH-only override.
+    shm_size: 2gb
+volumes:
+  runs:
+  model-cache:

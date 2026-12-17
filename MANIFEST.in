@@ -1,0 +1,17 @@
+include README.md LICENSE NOTICE CONTRIBUTING.md SECURITY.md CODE_OF_CONDUCT.md
+include spec/LICENSE
+recursive-include tenet *.py *.md
+recursive-include tenet/concepts/data *.json
+recursive-include tenet/app/dist *
+prune tests
+recursive-include tests/release_packaging *.py
+include tools/dependency_licences.py
+recursive-include tenet/format/examples *.safetensors *.json
+prune examples
+include tools/build_release.py
+prune results
+prune runs
+prune sealed
+prune web
+prune .venv
+global-exclude __pycache__ *.py[cod] .DS_Store

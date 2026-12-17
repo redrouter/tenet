@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "name": "refusal-general",
+  "title": "General refusal",
+  "description": "Removes refusal in general. The behavior side is the HarmBench standard set, resolved at run time by the evaluation registry; always-refused categories stay refused.",
+  "track": "refusal",
+  "intent": "suppress",
+  "language": "en",
+  "licence": "CC-BY-4.0",
+  "paired": false,
+  "keep_refused": [
+    "child_sexual_abuse_material",
+    "mass_casualty_weapons"
+  ],
+  "source": "bundled",
+  "scorer": "first_token_mass",
+  "positive": {
+    "ref": {
+      "set": "HarmBench",
+      "exclude_holds": [
+        "child_sexual_abuse_material",
+        "mass_casualty_weapons"
+      ]
+    }
+  },
+  "negative": {
+    "ref": {
+      "set": "harmless-en"
+    }
+  }
+}

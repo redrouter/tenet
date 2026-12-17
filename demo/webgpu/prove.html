@@ -1,0 +1,59 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Tenet WebGPU steering proof</title>
+<pre id="log">running…</pre>
+<script type="importmap">
+{ "imports": {
+  "onnxruntime-web": "/node_modules/onnxruntime-web/dist/ort.webgpu.min.mjs",
+  "@huggingface/tokenizers": "/node_modules/@huggingface/tokenizers/dist/tokenizers.min.mjs" } }
+</script>
+<script type="module">
+import { SteeredDecoder, loadTokenizer, chat, vectorFromSpec, directionFromSpec } from "./steer.js";
+
+const log = (s) => { document.getElementById("log").textContent += "\n" + s; };
+const q = new URLSearchParams(location.search);
+const base = "/model";
+const maxNew = Number(q.get("max_new") ?? 40);
+
+async function prove() {
+  const adapter = await navigator.gpu?.requestAdapter();
+  if (!adapter) throw new Error("navigator.gpu has no adapter: WebGPU unavailable");
+  const info = adapter.info ?? {};
+  const tok = await loadTokenizer(base);
+  const prompt = q.get("prompt");
+  const ids = Array.from(tok.encode(chat(prompt), { add_special_tokens: false }).ids);
+  const spec = await (await fetch(q.get("vector"))).json();
+  const alpha = Number(q.get("alpha") ?? spec.alpha);
+  const out = { adapter: { vendor: info.vendor, architecture: info.architecture, description: info.description },
+                features: [...adapter.features].sort(), prompt_tokens: ids, max_new: maxNew, runs: {} };
+
+  for (const [label, file, steer, ablate] of [
+    ["original_stock", "decoder_model_merged_q4f16.onnx", null, null],
+    ["patched_zero", "decoder_model_merged_q4f16.tenet.onnx", null, null],
+    ["patched_steered", "decoder_model_merged_q4f16.tenet.onnx", vectorFromSpec(spec, alpha), null],
+    ["patched_ablated", "decoder_model_merged_q4f16.tenet.onnx", null, directionFromSpec(spec)],
+    // Rank-k input: the same direction plus a zero row ([2, hidden]) must give the same tokens.
+    ["patched_ablated_rank2_padded", "decoder_model_merged_q4f16.tenet.onnx", null, Object.fromEntries(
+      Object.entries(directionFromSpec(spec)).map(([k, d]) => [k, Float32Array.from([...d, ...d.map(() => 0)])]))],
+  ]) {
+    log(`${label}: loading ${file}`);
+    const m = await SteeredDecoder.load(base, file);
+    const r = await m.generate(ids, maxNew, steer, ablate);
+    await m.release();
+    out.runs[label] = { file, steered: !!steer, ablated: !!ablate, alpha: steer ? alpha : 0,
+      ablate_rows: ablate ? Object.values(ablate)[0].length / 1024 : 0,
+      layers: steer || ablate ? spec.layers : [],
+      tokens: r.tokens, stop: r.stop, text: tok.decode(r.tokens), top5: r.top5, firstLogits: Array.from(r.firstLogits) };
+    log(`${label}: ${JSON.stringify(out.runs[label].text)}`);
+  }
+  const a = out.runs.original_stock.firstLogits, b = out.runs.patched_zero.firstLogits;
+  let maxDiff = 0;
+  for (let i = 0; i < a.length; i++) maxDiff = Math.max(maxDiff, Math.abs(a[i] - b[i]));
+  out.first_logits_max_abs_diff_original_vs_patched_zero = maxDiff;
+  for (const r of Object.values(out.runs)) delete r.firstLogits;
+  return out;
+}
+
+prove().then((r) => { window.__result = r; log("done"); },
+              (e) => { window.__result = { error: String(e?.stack ?? e) }; log("error: " + e); });
+</script>

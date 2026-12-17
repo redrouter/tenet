@@ -1,0 +1,17 @@
+# Template only. Authenticate SkyPilot to your own cloud locally.
+name: tenet
+resources:
+  accelerators: L4:1
+  disk_size: 100
+# No open ports; access with SSH forwarding on the provisioned VM.
+workdir: .
+setup: |
+  command -v docker
+  docker compose version
+  nvidia-smi
+run: |
+  set -eu
+  : "${TENET_IMAGE:?Set an accessible privately published image reference}"
+  : "${TENET_TOKEN:?Set an app bearer token}"
+  : "${TENET_MODEL_REVISION:?Set a verified model commit}"
+  docker compose -f docker/compose.yaml up --no-build --abort-on-container-exit

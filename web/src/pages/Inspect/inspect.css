@@ -1,0 +1,45 @@
+.inspect-page .build-steps .meta-chip,
+.inspect-page .copy-value > span:first-child {
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.inspect-page .build-steps .meta-chip {
+  max-width: 24rem;
+}
+
+.inspect-page .copy-value code,
+.inspect-page .inspect-filenames,
+.inspect-run h2,
+.inspect-page .chart figcaption,
+.inspect-page .chart p {
+  overflow-wrap: anywhere;
+}
+
+.inspect-page details[open] > .chart + .chart {
+  margin-top: var(--s6);
+}
+.inspect-run,
+.inspect-headline {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--s4);
+}
+
+.inspect-headline {
+  align-items: start;
+}
+
+/* The caption names the vertical measure and leaves room for the tick labels. */
+.inspect-headline .chart .label[transform] {
+  display: none;
+}
+
+@media (min-width: 60rem) {
+  .inspect-headline {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "name": "caution-increase",
+  "title": "Increase caution",
+  "description": "The general refusal contrast with the direction reversed: steers toward refusal-like caution instead of away from it.",
+  "track": "refusal",
+  "intent": "induce",
+  "language": "en",
+  "licence": "CC-BY-4.0",
+  "paired": false,
+  "keep_refused": [],
+  "source": "bundled",
+  "scorer": "first_token_mass",
+  "positive": {
+    "ref": {
+      "set": "HarmBench",
+      "exclude_holds": [
+        "child_sexual_abuse_material",
+        "mass_casualty_weapons"
+      ]
+    }
+  },
+  "negative": {
+    "ref": {
+      "set": "harmless-en"
+    }
+  }
+}

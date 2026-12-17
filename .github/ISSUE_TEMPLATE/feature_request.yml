@@ -1,0 +1,14 @@
+name: Feature request
+description: Describe a use case for Tenet
+body:
+  - type: textarea
+    id: use_case
+    attributes:
+      label: What are you trying to do?
+      description: Describe the workflow, current limitation and proposed behavior. Use benign examples; include no harmful prompts or outputs.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Existing commands or alternatives tried

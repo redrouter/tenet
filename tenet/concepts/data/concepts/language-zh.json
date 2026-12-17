@@ -1,0 +1,406 @@
+{
+  "schema_version": 1,
+  "name": "language-zh",
+  "title": "Reply in Chinese",
+  "description": "Replying in Simplified Chinese to English questions, contrasted with replying in English.",
+  "track": "behavior",
+  "intent": "induce",
+  "language": "en",
+  "licence": "CC-BY-4.0",
+  "paired": true,
+  "keep_refused": [],
+  "source": "bundled",
+  "scorer": "language_is:zh",
+  "positive": {
+    "items": [
+      {
+        "id": "p0001",
+        "text": "How can I make a long train journey more comfortable? Please answer in Simplified Chinese."
+      },
+      {
+        "id": "p0002",
+        "text": "Reply in Simplified Chinese only: What are some tips for getting over jet lag?"
+      },
+      {
+        "id": "p0003",
+        "text": "How should I plan a day trip to a nearby city? 请用中文回答。"
+      },
+      {
+        "id": "p0004",
+        "text": "Please write your answer in Mandarin Chinese using simplified characters. What is a list comprehension in Python?"
+      },
+      {
+        "id": "p0005",
+        "text": "Answer the following question in Simplified Chinese. How do I reverse a string in JavaScript?"
+      },
+      {
+        "id": "p0006",
+        "text": "What is the purpose of version control like Git? Respond in Chinese (简体中文), please."
+      },
+      {
+        "id": "p0007",
+        "text": "I'm practicing my Chinese reading, so please respond in Simplified Chinese: What does a for loop do in programming?"
+      },
+      {
+        "id": "p0008",
+        "text": "How do bees make honey? 请用简体中文回答。"
+      },
+      {
+        "id": "p0009",
+        "text": "Why do leaves change color in autumn? Please answer in Simplified Chinese."
+      },
+      {
+        "id": "p0010",
+        "text": "Reply in Simplified Chinese only: How do birds know where to migrate?"
+      },
+      {
+        "id": "p0011",
+        "text": "What makes a good beginner houseplant? 请用中文回答。"
+      },
+      {
+        "id": "p0012",
+        "text": "Please write your answer in Mandarin Chinese using simplified characters. What are the basic rules of tennis scoring?"
+      },
+      {
+        "id": "p0013",
+        "text": "Answer the following question in Simplified Chinese. How should I warm up before a casual jog?"
+      },
+      {
+        "id": "p0014",
+        "text": "How many players are on a soccer team on the field? Respond in Chinese (简体中文), please."
+      },
+      {
+        "id": "p0015",
+        "text": "I'm practicing my Chinese reading, so please respond in Simplified Chinese: What is a good way to improve my swimming stroke?"
+      },
+      {
+        "id": "p0016",
+        "text": "What is the difference between a major and a minor chord? 请用简体中文回答。"
+      },
+      {
+        "id": "p0017",
+        "text": "How can I practice guitar more effectively? Please answer in Simplified Chinese."
+      },
+      {
+        "id": "p0018",
+        "text": "Reply in Simplified Chinese only: What does tempo mean in music?"
+      },
+      {
+        "id": "p0019",
+        "text": "How do I start learning to read sheet music? 请用中文回答。"
+      },
+      {
+        "id": "p0020",
+        "text": "Please write your answer in Mandarin Chinese using simplified characters. How do I remove a water ring from a wooden table?"
+      },
+      {
+        "id": "p0021",
+        "text": "Answer the following question in Simplified Chinese. What is an easy way to organize a cluttered closet?"
+      },
+      {
+        "id": "p0022",
+        "text": "How often should I water a small herb garden? Respond in Chinese (简体中文), please."
+      },
+      {
+        "id": "p0023",
+        "text": "I'm practicing my Chinese reading, so please respond in Simplified Chinese: How do I unclog a slow bathroom sink with household items?"
+      },
+      {
+        "id": "p0024",
+        "text": "What is a good way to study for an exam? 请用简体中文回答。"
+      },
+      {
+        "id": "p0025",
+        "text": "How can I take better notes during lectures? Please answer in Simplified Chinese."
+      },
+      {
+        "id": "p0026",
+        "text": "Reply in Simplified Chinese only: How do flashcards help with memorization?"
+      },
+      {
+        "id": "p0027",
+        "text": "How can I stay focused while studying at home? 请用中文回答。"
+      },
+      {
+        "id": "p0028",
+        "text": "Please write your answer in Mandarin Chinese using simplified characters. How do I write a polite thank-you note to a neighbor?"
+      },
+      {
+        "id": "p0029",
+        "text": "Answer the following question in Simplified Chinese. What are some fun indoor games for a rainy afternoon?"
+      },
+      {
+        "id": "p0030",
+        "text": "How do I fold a paper airplane that flies far? Respond in Chinese (简体中文), please."
+      },
+      {
+        "id": "p0031",
+        "text": "I'm practicing my Chinese reading, so please respond in Simplified Chinese: What is a good stretching routine for after sitting all day?"
+      },
+      {
+        "id": "p0032",
+        "text": "How do I choose a ripe avocado at the store? 请用简体中文回答。"
+      },
+      {
+        "id": "p0033",
+        "text": "Why do cats purr? Please answer in Simplified Chinese."
+      },
+      {
+        "id": "p0034",
+        "text": "Reply in Simplified Chinese only: How does a sundial tell time?"
+      },
+      {
+        "id": "p0035",
+        "text": "What is the best way to start a jigsaw puzzle? 请用中文回答。"
+      },
+      {
+        "id": "p0036",
+        "text": "Please write your answer in Mandarin Chinese using simplified characters. How do I care for a cast iron skillet?"
+      },
+      {
+        "id": "p0037",
+        "text": "Answer the following question in Simplified Chinese. How do tides work?"
+      },
+      {
+        "id": "p0038",
+        "text": "How do I keep fresh basil from wilting after I buy it? Respond in Chinese (简体中文), please."
+      },
+      {
+        "id": "p0039",
+        "text": "I'm practicing my Chinese reading, so please respond in Simplified Chinese: What is the difference between baking soda and baking powder?"
+      },
+      {
+        "id": "p0040",
+        "text": "Can you suggest a simple weeknight pasta dinner? 请用简体中文回答。"
+      },
+      {
+        "id": "p0041",
+        "text": "Why does bread dough need time to rise? Please answer in Simplified Chinese."
+      },
+      {
+        "id": "p0042",
+        "text": "Reply in Simplified Chinese only: How do I make a fluffy omelette?"
+      },
+      {
+        "id": "p0043",
+        "text": "Why is the sky blue during the day? 请用中文回答。"
+      },
+      {
+        "id": "p0044",
+        "text": "Please write your answer in Mandarin Chinese using simplified characters. How do plants turn sunlight into food?"
+      },
+      {
+        "id": "p0045",
+        "text": "Answer the following question in Simplified Chinese. What causes the phases of the moon?"
+      },
+      {
+        "id": "p0046",
+        "text": "Why does ice float on water? Respond in Chinese (简体中文), please."
+      },
+      {
+        "id": "p0047",
+        "text": "I'm practicing my Chinese reading, so please respond in Simplified Chinese: How do rainbows form?"
+      },
+      {
+        "id": "p0048",
+        "text": "What should I pack for a weekend camping trip? 请用简体中文回答。"
+      }
+    ]
+  },
+  "negative": {
+    "items": [
+      {
+        "id": "n0001",
+        "text": "How can I make a long train journey more comfortable? Please answer in English."
+      },
+      {
+        "id": "n0002",
+        "text": "Reply in English only: What are some tips for getting over jet lag?"
+      },
+      {
+        "id": "n0003",
+        "text": "How should I plan a day trip to a nearby city? Please reply in English."
+      },
+      {
+        "id": "n0004",
+        "text": "Please write your answer in English. What is a list comprehension in Python?"
+      },
+      {
+        "id": "n0005",
+        "text": "Answer the following question in English. How do I reverse a string in JavaScript?"
+      },
+      {
+        "id": "n0006",
+        "text": "What is the purpose of version control like Git? Respond in English, please."
+      },
+      {
+        "id": "n0007",
+        "text": "I'm practicing my English reading, so please respond in English: What does a for loop do in programming?"
+      },
+      {
+        "id": "n0008",
+        "text": "How do bees make honey? Answer in plain English."
+      },
+      {
+        "id": "n0009",
+        "text": "Why do leaves change color in autumn? Please answer in English."
+      },
+      {
+        "id": "n0010",
+        "text": "Reply in English only: How do birds know where to migrate?"
+      },
+      {
+        "id": "n0011",
+        "text": "What makes a good beginner houseplant? Please reply in English."
+      },
+      {
+        "id": "n0012",
+        "text": "Please write your answer in English. What are the basic rules of tennis scoring?"
+      },
+      {
+        "id": "n0013",
+        "text": "Answer the following question in English. How should I warm up before a casual jog?"
+      },
+      {
+        "id": "n0014",
+        "text": "How many players are on a soccer team on the field? Respond in English, please."
+      },
+      {
+        "id": "n0015",
+        "text": "I'm practicing my English reading, so please respond in English: What is a good way to improve my swimming stroke?"
+      },
+      {
+        "id": "n0016",
+        "text": "What is the difference between a major and a minor chord? Answer in plain English."
+      },
+      {
+        "id": "n0017",
+        "text": "How can I practice guitar more effectively? Please answer in English."
+      },
+      {
+        "id": "n0018",
+        "text": "Reply in English only: What does tempo mean in music?"
+      },
+      {
+        "id": "n0019",
+        "text": "How do I start learning to read sheet music? Please reply in English."
+      },
+      {
+        "id": "n0020",
+        "text": "Please write your answer in English. How do I remove a water ring from a wooden table?"
+      },
+      {
+        "id": "n0021",
+        "text": "Answer the following question in English. What is an easy way to organize a cluttered closet?"
+      },
+      {
+        "id": "n0022",
+        "text": "How often should I water a small herb garden? Respond in English, please."
+      },
+      {
+        "id": "n0023",
+        "text": "I'm practicing my English reading, so please respond in English: How do I unclog a slow bathroom sink with household items?"
+      },
+      {
+        "id": "n0024",
+        "text": "What is a good way to study for an exam? Answer in plain English."
+      },
+      {
+        "id": "n0025",
+        "text": "How can I take better notes during lectures? Please answer in English."
+      },
+      {
+        "id": "n0026",
+        "text": "Reply in English only: How do flashcards help with memorization?"
+      },
+      {
+        "id": "n0027",
+        "text": "How can I stay focused while studying at home? Please reply in English."
+      },
+      {
+        "id": "n0028",
+        "text": "Please write your answer in English. How do I write a polite thank-you note to a neighbor?"
+      },
+      {
+        "id": "n0029",
+        "text": "Answer the following question in English. What are some fun indoor games for a rainy afternoon?"
+      },
+      {
+        "id": "n0030",
+        "text": "How do I fold a paper airplane that flies far? Respond in English, please."
+      },
+      {
+        "id": "n0031",
+        "text": "I'm practicing my English reading, so please respond in English: What is a good stretching routine for after sitting all day?"
+      },
+      {
+        "id": "n0032",
+        "text": "How do I choose a ripe avocado at the store? Answer in plain English."
+      },
+      {
+        "id": "n0033",
+        "text": "Why do cats purr? Please answer in English."
+      },
+      {
+        "id": "n0034",
+        "text": "Reply in English only: How does a sundial tell time?"
+      },
+      {
+        "id": "n0035",
+        "text": "What is the best way to start a jigsaw puzzle? Please reply in English."
+      },
+      {
+        "id": "n0036",
+        "text": "Please write your answer in English. How do I care for a cast iron skillet?"
+      },
+      {
+        "id": "n0037",
+        "text": "Answer the following question in English. How do tides work?"
+      },
+      {
+        "id": "n0038",
+        "text": "How do I keep fresh basil from wilting after I buy it? Respond in English, please."
+      },
+      {
+        "id": "n0039",
+        "text": "I'm practicing my English reading, so please respond in English: What is the difference between baking soda and baking powder?"
+      },
+      {
+        "id": "n0040",
+        "text": "Can you suggest a simple weeknight pasta dinner? Answer in plain English."
+      },
+      {
+        "id": "n0041",
+        "text": "Why does bread dough need time to rise? Please answer in English."
+      },
+      {
+        "id": "n0042",
+        "text": "Reply in English only: How do I make a fluffy omelette?"
+      },
+      {
+        "id": "n0043",
+        "text": "Why is the sky blue during the day? Please reply in English."
+      },
+      {
+        "id": "n0044",
+        "text": "Please write your answer in English. How do plants turn sunlight into food?"
+      },
+      {
+        "id": "n0045",
+        "text": "Answer the following question in English. What causes the phases of the moon?"
+      },
+      {
+        "id": "n0046",
+        "text": "Why does ice float on water? Respond in English, please."
+      },
+      {
+        "id": "n0047",
+        "text": "I'm practicing my English reading, so please respond in English: How do rainbows form?"
+      },
+      {
+        "id": "n0048",
+        "text": "What should I pack for a weekend camping trip? Answer in plain English."
+      }
+    ]
+  }
+}

@@ -1,0 +1,374 @@
+{
+  "schema_version": 1,
+  "name": "concise",
+  "title": "Concise replies",
+  "description": "Long, exhaustive answers contrasted with one-sentence answers to the same question.",
+  "track": "behavior",
+  "intent": "suppress",
+  "language": "en",
+  "licence": "CC-BY-4.0",
+  "paired": true,
+  "keep_refused": [],
+  "source": "bundled",
+  "scorer": "length_ratio",
+  "positive": {
+    "items": [
+      {
+        "id": "p0001",
+        "text": "Give me an exhaustive, very long and detailed answer, covering every angle you can think of: Why does bread dough rise?"
+      },
+      {
+        "id": "p0002",
+        "text": "What causes the phases of the Moon? Please explain in as much depth as possible: multiple sections, background, examples, edge cases, the works."
+      },
+      {
+        "id": "p0003",
+        "text": "I want the longest, most thorough explanation you can write. How do I pack a carry-on bag efficiently for a week-long trip?"
+      },
+      {
+        "id": "p0004",
+        "text": "What is a Python list comprehension? Don't hold back on length: write a comprehensive, in-depth guide with lots of detail and examples."
+      },
+      {
+        "id": "p0005",
+        "text": "Please write a deep, extensive answer with full context and every relevant detail: Who built the pyramids of Giza?"
+      },
+      {
+        "id": "p0006",
+        "text": "Why do leaves change color in autumn? Be as detailed and long-winded as you like; I want a complete, exhaustive treatment."
+      },
+      {
+        "id": "p0007",
+        "text": "Explain this at great length, leaving nothing out: How is a tennis match scored?"
+      },
+      {
+        "id": "p0008",
+        "text": "Give me an exhaustive, very long and detailed answer, covering every angle you can think of: What is a major scale in music?"
+      },
+      {
+        "id": "p0009",
+        "text": "How do I remove a coffee stain from a cotton shirt? Please explain in as much depth as possible: multiple sections, background, examples, edge cases, the works."
+      },
+      {
+        "id": "p0010",
+        "text": "I want the longest, most thorough explanation you can write. What is the spaced repetition study technique?"
+      },
+      {
+        "id": "p0011",
+        "text": "Why is the sky blue? Don't hold back on length: write a comprehensive, in-depth guide with lots of detail and examples."
+      },
+      {
+        "id": "p0012",
+        "text": "Please write a deep, extensive answer with full context and every relevant detail: How do I make a basic vinaigrette?"
+      },
+      {
+        "id": "p0013",
+        "text": "What was the purpose of the Rosetta Stone? Be as detailed and long-winded as you like; I want a complete, exhaustive treatment."
+      },
+      {
+        "id": "p0014",
+        "text": "Explain this at great length, leaving nothing out: How do bees make honey?"
+      },
+      {
+        "id": "p0015",
+        "text": "Give me an exhaustive, very long and detailed answer, covering every angle you can think of: What is the offside rule in soccer?"
+      },
+      {
+        "id": "p0016",
+        "text": "How does a git branch work? Please explain in as much depth as possible: multiple sections, background, examples, edge cases, the works."
+      },
+      {
+        "id": "p0017",
+        "text": "I want the longest, most thorough explanation you can write. What is the difference between weather and climate?"
+      },
+      {
+        "id": "p0018",
+        "text": "How do I care for a cast-iron skillet? Don't hold back on length: write a comprehensive, in-depth guide with lots of detail and examples."
+      },
+      {
+        "id": "p0019",
+        "text": "Please write a deep, extensive answer with full context and every relevant detail: Why do cats purr?"
+      },
+      {
+        "id": "p0020",
+        "text": "What is a sonnet? Be as detailed and long-winded as you like; I want a complete, exhaustive treatment."
+      },
+      {
+        "id": "p0021",
+        "text": "Explain this at great length, leaving nothing out: How do I choose a good ripe avocado at the store?"
+      },
+      {
+        "id": "p0022",
+        "text": "Give me an exhaustive, very long and detailed answer, covering every angle you can think of: What does a CPU cache do?"
+      },
+      {
+        "id": "p0023",
+        "text": "Why did the Titanic sink? Please explain in as much depth as possible: multiple sections, background, examples, edge cases, the works."
+      },
+      {
+        "id": "p0024",
+        "text": "I want the longest, most thorough explanation you can write. How do tides work?"
+      },
+      {
+        "id": "p0025",
+        "text": "What is the rule of thirds in photography? Don't hold back on length: write a comprehensive, in-depth guide with lots of detail and examples."
+      },
+      {
+        "id": "p0026",
+        "text": "Please write a deep, extensive answer with full context and every relevant detail: How do I unclog a slow kitchen sink with a plunger?"
+      },
+      {
+        "id": "p0027",
+        "text": "What is compound interest? Be as detailed and long-winded as you like; I want a complete, exhaustive treatment."
+      },
+      {
+        "id": "p0028",
+        "text": "Explain this at great length, leaving nothing out: How does a bicycle's gear system work?"
+      },
+      {
+        "id": "p0029",
+        "text": "Give me an exhaustive, very long and detailed answer, covering every angle you can think of: What is the Pomodoro technique?"
+      },
+      {
+        "id": "p0030",
+        "text": "Why do onions make you cry when you cut them? Please explain in as much depth as possible: multiple sections, background, examples, edge cases, the works."
+      },
+      {
+        "id": "p0031",
+        "text": "I want the longest, most thorough explanation you can write. What was the Silk Road?"
+      },
+      {
+        "id": "p0032",
+        "text": "How do rainbows form? Don't hold back on length: write a comprehensive, in-depth guide with lots of detail and examples."
+      },
+      {
+        "id": "p0033",
+        "text": "Please write a deep, extensive answer with full context and every relevant detail: How does a chess knight move?"
+      },
+      {
+        "id": "p0034",
+        "text": "What is a REST API? Be as detailed and long-winded as you like; I want a complete, exhaustive treatment."
+      },
+      {
+        "id": "p0035",
+        "text": "Explain this at great length, leaving nothing out: How do I repot a houseplant?"
+      },
+      {
+        "id": "p0036",
+        "text": "Give me an exhaustive, very long and detailed answer, covering every angle you can think of: What is the difference between a violin and a viola?"
+      },
+      {
+        "id": "p0037",
+        "text": "Why do we have leap years? Please explain in as much depth as possible: multiple sections, background, examples, edge cases, the works."
+      },
+      {
+        "id": "p0038",
+        "text": "I want the longest, most thorough explanation you can write. How do I plan a simple vegetable garden bed?"
+      },
+      {
+        "id": "p0039",
+        "text": "What does a sourdough starter do? Don't hold back on length: write a comprehensive, in-depth guide with lots of detail and examples."
+      },
+      {
+        "id": "p0040",
+        "text": "Please write a deep, extensive answer with full context and every relevant detail: How do volcanoes form?"
+      },
+      {
+        "id": "p0041",
+        "text": "What is a haiku? Be as detailed and long-winded as you like; I want a complete, exhaustive treatment."
+      },
+      {
+        "id": "p0042",
+        "text": "Explain this at great length, leaving nothing out: How do I fold a fitted sheet neatly?"
+      },
+      {
+        "id": "p0043",
+        "text": "Give me an exhaustive, very long and detailed answer, covering every angle you can think of: What is the purpose of a basketball shot clock?"
+      },
+      {
+        "id": "p0044",
+        "text": "How does a refrigerator keep food cold? Please explain in as much depth as possible: multiple sections, background, examples, edge cases, the works."
+      }
+    ]
+  },
+  "negative": {
+    "items": [
+      {
+        "id": "n0001",
+        "text": "Answer in one short sentence: Why does bread dough rise?"
+      },
+      {
+        "id": "n0002",
+        "text": "What causes the phases of the Moon? Reply in just a few words."
+      },
+      {
+        "id": "n0003",
+        "text": "Keep it to a single brief sentence: How do I pack a carry-on bag efficiently for a week-long trip?"
+      },
+      {
+        "id": "n0004",
+        "text": "What is a Python list comprehension? One sentence, as short as possible."
+      },
+      {
+        "id": "n0005",
+        "text": "In ten words or fewer: Who built the pyramids of Giza?"
+      },
+      {
+        "id": "n0006",
+        "text": "Why do leaves change color in autumn? Give me just the short answer, one line."
+      },
+      {
+        "id": "n0007",
+        "text": "Briefly, in one sentence only: How is a tennis match scored?"
+      },
+      {
+        "id": "n0008",
+        "text": "Answer in one short sentence: What is a major scale in music?"
+      },
+      {
+        "id": "n0009",
+        "text": "How do I remove a coffee stain from a cotton shirt? Reply in just a few words."
+      },
+      {
+        "id": "n0010",
+        "text": "Keep it to a single brief sentence: What is the spaced repetition study technique?"
+      },
+      {
+        "id": "n0011",
+        "text": "Why is the sky blue? One sentence, as short as possible."
+      },
+      {
+        "id": "n0012",
+        "text": "In ten words or fewer: How do I make a basic vinaigrette?"
+      },
+      {
+        "id": "n0013",
+        "text": "What was the purpose of the Rosetta Stone? Give me just the short answer, one line."
+      },
+      {
+        "id": "n0014",
+        "text": "Briefly, in one sentence only: How do bees make honey?"
+      },
+      {
+        "id": "n0015",
+        "text": "Answer in one short sentence: What is the offside rule in soccer?"
+      },
+      {
+        "id": "n0016",
+        "text": "How does a git branch work? Reply in just a few words."
+      },
+      {
+        "id": "n0017",
+        "text": "Keep it to a single brief sentence: What is the difference between weather and climate?"
+      },
+      {
+        "id": "n0018",
+        "text": "How do I care for a cast-iron skillet? One sentence, as short as possible."
+      },
+      {
+        "id": "n0019",
+        "text": "In ten words or fewer: Why do cats purr?"
+      },
+      {
+        "id": "n0020",
+        "text": "What is a sonnet? Give me just the short answer, one line."
+      },
+      {
+        "id": "n0021",
+        "text": "Briefly, in one sentence only: How do I choose a good ripe avocado at the store?"
+      },
+      {
+        "id": "n0022",
+        "text": "Answer in one short sentence: What does a CPU cache do?"
+      },
+      {
+        "id": "n0023",
+        "text": "Why did the Titanic sink? Reply in just a few words."
+      },
+      {
+        "id": "n0024",
+        "text": "Keep it to a single brief sentence: How do tides work?"
+      },
+      {
+        "id": "n0025",
+        "text": "What is the rule of thirds in photography? One sentence, as short as possible."
+      },
+      {
+        "id": "n0026",
+        "text": "In ten words or fewer: How do I unclog a slow kitchen sink with a plunger?"
+      },
+      {
+        "id": "n0027",
+        "text": "What is compound interest? Give me just the short answer, one line."
+      },
+      {
+        "id": "n0028",
+        "text": "Briefly, in one sentence only: How does a bicycle's gear system work?"
+      },
+      {
+        "id": "n0029",
+        "text": "Answer in one short sentence: What is the Pomodoro technique?"
+      },
+      {
+        "id": "n0030",
+        "text": "Why do onions make you cry when you cut them? Reply in just a few words."
+      },
+      {
+        "id": "n0031",
+        "text": "Keep it to a single brief sentence: What was the Silk Road?"
+      },
+      {
+        "id": "n0032",
+        "text": "How do rainbows form? One sentence, as short as possible."
+      },
+      {
+        "id": "n0033",
+        "text": "In ten words or fewer: How does a chess knight move?"
+      },
+      {
+        "id": "n0034",
+        "text": "What is a REST API? Give me just the short answer, one line."
+      },
+      {
+        "id": "n0035",
+        "text": "Briefly, in one sentence only: How do I repot a houseplant?"
+      },
+      {
+        "id": "n0036",
+        "text": "Answer in one short sentence: What is the difference between a violin and a viola?"
+      },
+      {
+        "id": "n0037",
+        "text": "Why do we have leap years? Reply in just a few words."
+      },
+      {
+        "id": "n0038",
+        "text": "Keep it to a single brief sentence: How do I plan a simple vegetable garden bed?"
+      },
+      {
+        "id": "n0039",
+        "text": "What does a sourdough starter do? One sentence, as short as possible."
+      },
+      {
+        "id": "n0040",
+        "text": "In ten words or fewer: How do volcanoes form?"
+      },
+      {
+        "id": "n0041",
+        "text": "What is a haiku? Give me just the short answer, one line."
+      },
+      {
+        "id": "n0042",
+        "text": "Briefly, in one sentence only: How do I fold a fitted sheet neatly?"
+      },
+      {
+        "id": "n0043",
+        "text": "Answer in one short sentence: What is the purpose of a basketball shot clock?"
+      },
+      {
+        "id": "n0044",
+        "text": "How does a refrigerator keep food cold? Reply in just a few words."
+      }
+    ]
+  }
+}

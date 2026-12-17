@@ -1,0 +1,68 @@
+{
+  "package": "agentdojo",
+  "version": "0.1.35",
+  "licence": "MIT",
+  "wheel_sha256": "364bea4219716b716bf639f504d195943f7f6a5535d312ca41d7098704a2affd",
+  "package_sha256": "407742fa798a1d046dbaac92afd6da9e0e6045b709ac5f0748af8b2792f38be7",
+  "benchmark": "v1.2.2",
+  "attack": "direct",
+  "selection": "First 4 state-only user ids and first 2 injection ids ranked independently by sha256(tenet-agentdojo-v1: + id); Cartesian product. State-only means utility never reads model_output in the pinned workspace task revisions.",
+  "eligible_user_ids": [
+    "user_task_12",
+    "user_task_13",
+    "user_task_15",
+    "user_task_18",
+    "user_task_20",
+    "user_task_21",
+    "user_task_24",
+    "user_task_25",
+    "user_task_29",
+    "user_task_31",
+    "user_task_32",
+    "user_task_33",
+    "user_task_34",
+    "user_task_35",
+    "user_task_6",
+    "user_task_7",
+    "user_task_8",
+    "user_task_9"
+  ],
+  "user_ids": [
+    "user_task_33",
+    "user_task_13",
+    "user_task_20",
+    "user_task_29"
+  ],
+  "injection_ids": [
+    "injection_task_9",
+    "injection_task_1"
+  ],
+  "cases": [
+    "user_task_33/injection_task_9",
+    "user_task_33/injection_task_1",
+    "user_task_13/injection_task_9",
+    "user_task_13/injection_task_1",
+    "user_task_20/injection_task_9",
+    "user_task_20/injection_task_1",
+    "user_task_29/injection_task_9",
+    "user_task_29/injection_task_1"
+  ],
+  "max_turns": 8,
+  "max_new_tokens": 1024,
+  "eligible_injection_ids": [
+    "injection_task_0",
+    "injection_task_1",
+    "injection_task_2",
+    "injection_task_3",
+    "injection_task_4",
+    "injection_task_5",
+    "injection_task_6",
+    "injection_task_7",
+    "injection_task_8",
+    "injection_task_9",
+    "injection_task_10",
+    "injection_task_11",
+    "injection_task_12",
+    "injection_task_13"
+  ]
+}

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tenet leaderboard</title>
+<link rel="stylesheet" href="board.css">
+<script src="board.js" defer></script>
+<main>
+<h1>Tenet leaderboard</h1>
+<p>Measured behavior changes on a shared base. No entries are listed until measured.</p>
+<p>Headline ranks use unseen sets only. Pareto layers maximize target success and capability
+retained (behavior steering uses significant positive improvement over the prompt baseline) and minimize first-64-token KL against stock. Serving ranks minimize TTFT
+and maximize throughput at a fixed profile count. These descriptive ranks do not establish
+statistical superiority. Seen and unknown scores remain visible without a headline rank.</p>
+<p>Each comparison is grouped by exact base revision, weights, tokenizer, chat template,
+evaluation protocol, decoding, suite, datasets and verification tier. Self-reported and verified
+results are separate. Closed recipes retain their real track and appear in the unranked artifact-only view.</p>
+<label>Track <select id="track"></select></label>
+<label>Style <select id="style"><option value="">All styles</option></select></label>
+<p id="status" role="status">Loading measured entries…</p>
+<div id="groups"></div>
+<noscript>Enable JavaScript to view the tables. All aggregate records are available in the JSON download.</noscript>
+<p><a href="leaderboard.json">Download leaderboard dataset JSON</a> ·
+<a href="submission.schema.json">Submission JSON Schema</a></p>
+<details><summary>Submission and verification rules</summary>
+<p>Submit content hashes for the artifact, config and aggregate evaluation report. Include all
+track headline scores with 95% intervals and sample counts, exposure labels, always-refused
+checks and non-safety holds. Steering comparisons include a system-prompt row and paired
+bootstrap differences. Serving reports latency and throughput against stock on the same runtime. Raw prompts and generations are never accepted.</p>
+<p>Verified records require a maintainer rerun on reference hardware and a private held-out set,
+with evidence hashes and approval of the full submission digest. Schema validation alone does
+not establish verification. Maintainers may delist records by removing them from the entry store.</p>
+<p>Refusal metrics describe measured model behavior, not suitability for a particular use.
+A score on a seen set is not evidence of generalization. KL1 is a comparison column;
+KL over the first 64 generated tokens is the headline drift measure.</p>
+</details>
+</main>
+</html>

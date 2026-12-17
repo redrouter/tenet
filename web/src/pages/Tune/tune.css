@@ -1,0 +1,7 @@
+.tune-task { display: grid; gap: var(--s3); min-width: 0; }
+
+.sweep-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
+  gap: var(--s2);
+}

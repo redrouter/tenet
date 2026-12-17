@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+runs/
+/results/
+.DS_Store
+.ruff_cache/
+build/
+dist/
+# Sealed evaluation data and raw model outputs. Never commit.
+sealed/
+.tenet/
+*.sealed.*
+node_modules/
+web/dist/

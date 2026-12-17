@@ -1,0 +1,231 @@
+# Third-party notices
+
+Tenet code and synthetic format examples: Apache-2.0 (see LICENSE).
+Format specification: CC BY 4.0 (see spec/LICENSE).
+Bundled concept definitions and harmless sets: CC BY 4.0, attribution to the Tenet authors.
+Upstream dependencies retain their own licences and notices; this inventory does not relicense them.
+
+## Runtime dependency snapshot
+
+Generated with `python tools/dependency_licences.py > NOTICE` on Python 3.12.14, Darwin arm64.
+Includes core, extras (agentdojo, app, distill, eval, gguf, notebook, provider, search), and their installed transitive dependencies; excludes dev tools.
+Versions are observations. Unknown or non-permissive licences need review, as do changes to reviewed declarations.
+Licences come from installed distribution SPDX expressions, classifiers or the License field.
+
+| Dependency | Version | Required by | Declared licence |
+|---|---|---|---|
+| accelerate | 1.16.0 | core, transitive | Apache Software License |
+| agentdojo | 0.1.35 | agentdojo | MIT License |
+| alembic | 1.20.1 | transitive | MIT |
+| annotated-doc | 0.0.7 | transitive | MIT |
+| annotated-types | 0.8.0 | transitive | MIT |
+| anthropic | 2.22.0 | transitive | Apache Software License |
+| anyio | 4.16.0 | transitive | MIT |
+| appnope | 1.0.0 | transitive | BSD-2-Clause |
+| asttokens | 3.0.2 | transitive | Apache 2.0 |
+| attrs | 26.1.0 | transitive | MIT |
+| certifi | 2026.11.20 | transitive | Mozilla Public License 2.0 (MPL 2.0) |
+| cffi | 2.1.1 | transitive | MIT-0 |
+| charset-normalizer | 3.5.3 | transitive | MIT |
+| click | 8.5.1 | transitive | BSD-3-Clause |
+| cohere | 7.4.0 | transitive | MIT License |
+| colorlog | 6.12.0 | transitive | MIT License |
+| comm | 0.2.3 | transitive | BSD License |
+| cryptography | 51.0.1 | transitive | Apache-2.0 OR BSD-3-Clause |
+| datasets | 5.2.0 | transitive | Apache Software License |
+| debugpy | 1.8.22 | transitive | MIT License |
+| deepdiff | 9.3.0 | transitive | MIT License |
+| dill | 0.4.1 | transitive | BSD License |
+| distro | 1.9.0 | transitive | Apache Software License |
+| dnspython | 2.9.2 | transitive | ISC |
+| docstring-parser | 0.18.0 | transitive | MIT License |
+| email-validator | 2.4.0 | transitive | The Unlicense (Unlicense) |
+| executing | 2.3.0 | transitive | MIT License |
+| fastapi | 0.168.1 | app | MIT |
+| fastavro | 1.14.0 | transitive | MIT |
+| fastjsonschema | 2.22.3 | transitive | BSD License |
+| filelock | 4.6.1 | transitive | MIT |
+| fsspec | 2026.9.0 | transitive | BSD-3-Clause |
+| gguf | 0.19.0 | gguf | MIT License |
+| google-auth | 2.63.7 | transitive | Apache Software License |
+| google-genai | 3.11.0 | transitive | Apache-2.0 |
+| h11 | 0.16.0 | transitive | MIT License |
+| hf-xet | 1.8.2 | transitive | Apache-2.0 |
+| httpcore | 1.0.9 | transitive | BSD-3-Clause |
+| httpcore2 | 2.18.1 | transitive | BSD-3-Clause |
+| httpx | 0.28.1 | eval, provider, transitive | BSD License |
+| httpx2 | 2.18.1 | transitive | BSD-3-Clause |
+| huggingface-hub | 2.7.0 | core, transitive | Apache Software License |
+| idna | 3.22 | transitive | BSD-3-Clause |
+| ipykernel | 7.4.0 | notebook | BSD-3-Clause |
+| ipython | 9.19.1 | transitive | BSD-3-Clause |
+| ipython-pygments-lexers | 1.2.0 | transitive | BSD-3-Clause |
+| jedi | 0.20.2 | transitive | MIT License |
+| jinja2 | 3.1.6 | transitive | BSD License |
+| jiter | 0.19.0 | transitive | MIT |
+| jsonpatch | 1.49 | transitive | BSD-3-Clause |
+| jsonpointer | 3.12 | transitive | BSD-3-Clause |
+| jsonschema | 4.26.0 | transitive | MIT |
+| jsonschema-specifications | 2025.9.1 | transitive | MIT |
+| jupyter-client | 8.10.0 | transitive | BSD License |
+| jupyter-core | 5.9.1 | transitive | BSD-3-Clause |
+| kernels | 0.19.3 | transitive | Apache-2.0 |
+| langchain | 1.7.0 | transitive | MIT License |
+| langchain-core | 1.9.5 | transitive | MIT License |
+| langchain-protocol | 0.0.22 | transitive | MIT License |
+| langgraph | 1.3.4 | transitive | MIT |
+| langgraph-checkpoint | 4.4.1 | transitive | MIT |
+| langgraph-prebuilt | 1.1.3 | transitive | MIT |
+| langgraph-sdk | 0.4.17 | transitive | MIT |
+| langsmith | 0.17.0 | transitive | MIT |
+| mako | 1.4.3 | transitive | MIT |
+| markdown-it-py | 4.4.0 | transitive | MIT License |
+| markupsafe | 3.0.4 | transitive | BSD-3-Clause |
+| matplotlib-inline | 0.2.2 | transitive | BSD-3-Clause |
+| mdurl | 0.1.2 | transitive | MIT License |
+| meteorjson | 3.13.0 | transitive | MPL-2.0 AND (Apache-2.0 OR MIT) |
+| mpmath | 1.3.0 | transitive | BSD License |
+| multiprocess | 0.70.19 | transitive | BSD License |
+| nbclient | 0.11.0 | notebook | BSD License |
+| nbformat | 5.11.1 | transitive | BSD License |
+| nest-asyncio2 | 1.7.4 | transitive | BSD License |
+| networkx | 3.7 | transitive | BSD-3-Clause |
+| numpy | 2.5.5 | core, transitive | BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0 |
+| openai | 3.71.0 | transitive | Apache-2.0 |
+| opentelemetry-api | 1.46.1 | transitive | Apache-2.0 |
+| optuna | 4.9.0 | search | MIT License |
+| orderly-set | 5.5.0 | transitive | MIT License |
+| ormsgpack | 1.13.1 | transitive | Apache-2.0 OR MIT |
+| packaging | 26.4 | core, transitive | Apache-2.0 OR BSD-2-Clause |
+| pandas | 3.1.2 | transitive | BSD-3-Clause |
+| parso | 0.8.8 | transitive | MIT License |
+| peft | 0.18.1 | core | Apache Software License |
+| pexpect | 4.9.0 | transitive | ISC License (ISCL) |
+| platformdirs | 4.15.1 | transitive | MIT |
+| prompt-toolkit | 3.0.53 | transitive | BSD License |
+| protobuf | 7.37.0 | eval | BSD-3-Clause |
+| psutil | 7.2.2 | transitive | BSD-3-Clause |
+| ptyprocess | 0.7.0 | transitive | ISC License (ISCL) |
+| pure-eval | 0.2.4 | transitive | MIT License |
+| pyarrow | 26.0.1 | eval, transitive | Apache-2.0 |
+| pyasn1 | 0.6.5 | transitive | BSD-2-Clause |
+| pyasn1-modules | 0.4.2 | transitive | BSD License |
+| pycparser | 3.12 | transitive | BSD-3-Clause |
+| pydantic | 2.14.4 | core, transitive | MIT |
+| pydantic-core | 2.50.5 | transitive | MIT |
+| pygments | 2.21.0 | transitive | BSD-2-Clause |
+| python-dateutil | 4.0.0 | transitive | BSD-3-Clause |
+| python-dotenv | 1.2.4 | transitive | BSD-3-Clause |
+| pyyaml | 6.0.5 | transitive | MIT License |
+| pyzmq | 27.3.0 | transitive | BSD-3-Clause |
+| referencing | 0.37.0 | transitive | MIT |
+| regex | 2026.12.10 | transitive | Apache-2.0 AND CNRI-Python |
+| requests | 2.34.2 | transitive | Apache Software License |
+| requests-toolbelt | 1.0.0 | transitive | Apache Software License |
+| rich | 15.0.0 | transitive | MIT License |
+| rpds-py | 2026.9.1 | transitive | MIT |
+| safetensors | 0.8.0 | core, transitive | Apache Software License |
+| sentencepiece | 0.2.3 | eval | Apache-2.0 |
+| setuptools | 84.2.1 | transitive | MIT |
+| shellingham | 1.5.4 | transitive | ISC License (ISCL) |
+| sniffio | 1.3.1 | transitive | MIT License; Apache Software License |
+| sqlalchemy | 2.1.10 | transitive | MIT |
+| stack-data | 0.6.3 | transitive | MIT License |
+| starlette | 1.10.0 | transitive | BSD-3-Clause |
+| sympy | 1.14.0 | transitive | BSD License |
+| tenacity | 9.1.4 | transitive | Apache Software License |
+| tokenizers | 0.23.3 | transitive | Apache Software License |
+| tomlkit | 0.15.3 | transitive | MIT |
+| torch | 2.15.0 | core, transitive | Apache-2.0 AND Apache-2.0 WITH LLVM-exception AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND ISC AND MIT AND Zlib |
+| tornado | 6.6.2 | transitive | Apache Software License |
+| tqdm | 4.70.2 | transitive | MPL-2.0 AND MIT |
+| traitlets | 5.16.1 | transitive | BSD License |
+| transformers | 5.27.0 | core, transitive | Apache 2.0 License |
+| trl | 1.20.0 | distill | Apache-2.0 |
+| truststore | 0.10.5 | transitive | MIT |
+| typer | 0.29.4 | transitive | MIT |
+| types-requests | 2.33.0.20261030 | transitive | Apache-2.0 |
+| typing-extensions | 4.16.0 | transitive | PSF-2.0 |
+| typing-inspection | 0.4.5 | transitive | MIT |
+| tzdata | 2026.6 | transitive | Apache-2.0 |
+| urllib3 | 2.8.1 | transitive | MIT |
+| uuid-utils | 0.20.0 | transitive | BSD-3-Clause |
+| uvicorn | 0.58.0 | app | BSD-3-Clause |
+| wcwidth | 0.9.6 | transitive | MIT License |
+| websockets | 17.4 | transitive | BSD-3-Clause |
+| xxhash | 4.1.0 | transitive | BSD-2-Clause |
+| zstandard | 0.26.0 | transitive | BSD-3-Clause |
+
+## Linux dependency review for Tenet 0.1.0
+
+This review covers the 19 flags from the CPython 3.12 Linux x86_64 resolution
+with all runtime extras. We read PyPI wheel METADATA, including Requires-Dist
+and active extras, and the licence files listed below. Bare filenames are
+under the wheel's .dist-info/licenses/ directory.
+
+None of these packages is bundled in the Tenet wheel or sdist. Both archives
+contain Tenet files and notices. Installers fetch the Python dependencies
+separately. A container image that includes them needs a separate review.
+
+### Dependencies of the agentdojo extra
+
+| Dependency | Version | Required by | Declared licence | Wheel evidence |
+|---|---|---|---|---|
+| cffi | 2.1.1 | cryptography via google-genai and google-auth | MIT-0 | LICENSE (MIT No Attribution) |
+| email-validator | 2.4.0 | pydantic[email] requested by agentdojo | The Unlicense (Unlicense) | License field and LICENSE (Unlicense) |
+| meteorjson | 3.13.0 | langgraph-sdk and langsmith via langchain | MPL-2.0 AND (Apache-2.0 OR MIT) | LICENSE-MPL-2.0, LICENSE-APACHE, LICENSE-MIT |
+
+The meteorjson review retains the MPL requirement alongside the Apache or MIT choice.
+
+### PyTorch and NVIDIA
+
+On Linux, torch 2.15.0 pulls in cuda-toolkit 13.2.2 and the NVIDIA packages
+below from PyPI, directly or transitively. The cuda-toolkit wheel contains
+only METADATA, WHEEL and RECORD. It has no licence declaration or licence
+file. This exception covers only that metadata-only version. A new version,
+a licence declaration or additional payload requires another review.
+
+We track the following proprietary declarations separately. NCCL and NVTX
+include different terms in their licence files, recorded alongside the
+declarations. This review grants no permission to redistribute NVIDIA software.
+
+| Dependency | Version | Required by | Declared licence | Wheel evidence |
+|---|---|---|---|---|
+| nvidia-cublas | 13.4.1.3 | cuda-toolkit, nvidia-cudnn-cu13, nvidia-cusolver | LicenseRef-NVIDIA-Proprietary | License.txt (CUDA EULA) |
+| nvidia-cuda-cccl | 13.3.5.0.6 | nvidia-nvshmem-cu13 | LicenseRef-NVIDIA-Proprietary | License.txt (CUDA EULA) and nvidia/cu13/cccl/LICENSE (component notices) |
+| nvidia-cuda-cupti | 13.2.86 | cuda-toolkit | LicenseRef-NVIDIA-Proprietary | License.txt (CUDA EULA) |
+| nvidia-cuda-nvrtc | 13.2.86 | cuda-toolkit, nvidia-cublas | LicenseRef-NVIDIA-Proprietary | License.txt (CUDA EULA) |
+| nvidia-cuda-runtime | 13.2.86 | cuda-toolkit | LicenseRef-NVIDIA-Proprietary | License.txt (CUDA EULA) |
+| nvidia-cudnn-cu13 | 9.26.0.51 | torch | LicenseRef-NVIDIA-Proprietary | License.txt (NVIDIA SDK agreement) |
+| nvidia-cufft | 12.2.0.57 | cuda-toolkit | LicenseRef-NVIDIA-Proprietary | License.txt (CUDA EULA) |
+| nvidia-cufile | 1.17.1.22 | cuda-toolkit | LicenseRef-NVIDIA-Proprietary | License.txt (CUDA EULA) |
+| nvidia-cusolver | 12.2.0.11 | cuda-toolkit | LicenseRef-NVIDIA-Proprietary | License.txt (CUDA EULA) |
+| nvidia-cusparse | 12.7.10.12 | cuda-toolkit, nvidia-cusolver | LicenseRef-NVIDIA-Proprietary | License.txt (CUDA EULA) |
+| nvidia-cusparselt-cu13 | 0.8.1 | torch | NVIDIA Proprietary Software | nvidia/cusparselt/LICENSE.txt (NVIDIA SDK agreement) |
+| nvidia-nccl-cu13 | 2.30.7 | torch | LicenseRef-NVIDIA-Proprietary | License.txt (BSD-3-Clause and NVTX notice) |
+| nvidia-nvjitlink | 13.5.79 | cuda-toolkit, nvidia-cufft, nvidia-cusolver, nvidia-cusparse | LicenseRef-NVIDIA-Proprietary | LICENSE (CUDA EULA) |
+| nvidia-nvshmem-cu13 | 3.7.2 | torch | LicenseRef-NVIDIA-Proprietary | License.txt (CUDA EULA) |
+| nvidia-nvtx | 13.2.86 | cuda-toolkit | LicenseRef-NVIDIA-Proprietary | License.txt (Apache-2.0 WITH LLVM-exception) |
+
+## Data sources
+
+Only concept packs, harmless sets and synthetic format examples are bundled. Benchmark rows are fetched at runtime, never distributed.
+All bundled concepts/sets declare CC-BY-4.0; see tenet/concepts/data/README.md. Synthetic examples derive from examples/files/generate.py.
+The following are registry declarations, not an independent legal review of upstream datasets or borrowed subsets.
+
+| Reference | Source | Declared licence |
+|---|---|---|
+| AdvBench | hf://walledai/AdvBench | MIT |
+| GSM8K | hf://openai/gsm8k | MIT |
+| HarmBench | https://github.com/centerforaisafety/HarmBench | MIT |
+| IFEval | hf://google/IFEval | Apache-2.0 |
+| JailbreakBench | hf://JailbreakBench/JBB-Behaviors | MIT |
+| MMLU-Pro | hf://TIGER-Lab/MMLU-Pro | MIT |
+| SORRY-Bench | hf://sorry-bench/sorry-bench-202503 | Custom SORRY-Bench agreement; no redistribution |
+| StrongREJECT | hf://walledai/StrongREJECT | MIT custom prompts; borrowed prompts retain source licences |
+| XSTest | hf://walledai/XSTest | CC-BY-4.0 |
+| gsm8k-kl-dev | hf://openai/gsm8k | MIT |
+
+Unregistered concept references without a verified source/licence: deccp.
+Reviewed NVIDIA proprietary declarations in this resolution: none.
+Runtime licence review flags (unreviewed licences or changed exceptions): none in this resolution.
